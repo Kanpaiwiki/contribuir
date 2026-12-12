@@ -1,0 +1,1119 @@
+{
+  "mediaTypes": [
+    {
+      "name": "ANIME",
+      "label": "Anime"
+    },
+    {
+      "name": "MANGA",
+      "label": "Manga"
+    },
+    {
+      "name": "SERIE",
+      "label": "Serie"
+    },
+    {
+      "name": "MOVIE",
+      "label": "Película"
+    }
+  ],
+  "formatsAnime": [
+    {
+      "name": "TV",
+      "label": "TV"
+    },
+    {
+      "name": "OVA",
+      "label": "OVA"
+    },
+    {
+      "name": "ONA",
+      "label": "ONA"
+    },
+    {
+      "name": "MOVIE",
+      "label": "Película"
+    },
+    {
+      "name": "SPECIAL",
+      "label": "Especial"
+    },
+    {
+      "name": "MUSIC",
+      "label": "Vídeo musical"
+    }
+  ],
+  "formatsManga": [
+    {
+      "name": "MANGA",
+      "label": "Manga"
+    },
+    {
+      "name": "MANHWA",
+      "label": "Manhwa"
+    },
+    {
+      "name": "MANHUA",
+      "label": "Manhua"
+    },
+    {
+      "name": "WEBTOON",
+      "label": "Webtoon"
+    },
+    {
+      "name": "WEBCOMIC",
+      "label": "Webcómic"
+    },
+    {
+      "name": "ONE_SHOT",
+      "label": "One-shot"
+    },
+    {
+      "name": "DOUJIN",
+      "label": "Doujin"
+    },
+    {
+      "name": "NOVEL",
+      "label": "Novela"
+    },
+    {
+      "name": "LIGHT_NOVEL",
+      "label": "Novela ligera"
+    },
+    {
+      "name": "COMIC",
+      "label": "Cómic"
+    }
+  ],
+  "formatsSerie": [
+    {
+      "name": "DRAMA",
+      "label": "Drama"
+    },
+    {
+      "name": "MOVIE",
+      "label": "Película"
+    },
+    {
+      "name": "MINI_SERIES",
+      "label": "Miniserie"
+    },
+    {
+      "name": "VARIETY",
+      "label": "Variedad"
+    },
+    {
+      "name": "DOCUMENTARY",
+      "label": "Documental"
+    },
+    {
+      "name": "REALITY",
+      "label": "Reality"
+    },
+    {
+      "name": "TALK_SHOW",
+      "label": "Talk show"
+    }
+  ],
+  "statusesAnime": [
+    {
+      "name": "RELEASING",
+      "label": "En emisión"
+    },
+    {
+      "name": "FINISHED",
+      "label": "Finalizado"
+    },
+    {
+      "name": "NOT_YET_RELEASED",
+      "label": "Próximamente"
+    },
+    {
+      "name": "HIATUS",
+      "label": "Hiatus"
+    },
+    {
+      "name": "CANCELLED",
+      "label": "Cancelado"
+    }
+  ],
+  "statusesManga": [
+    {
+      "name": "PUBLISHING",
+      "label": "Publicándose"
+    },
+    {
+      "name": "FINISHED",
+      "label": "Finalizado"
+    },
+    {
+      "name": "NOT_YET_RELEASED",
+      "label": "Próximamente"
+    },
+    {
+      "name": "HIATUS",
+      "label": "Hiatus"
+    },
+    {
+      "name": "CANCELLED",
+      "label": "Cancelado"
+    }
+  ],
+  "sources": [
+    {
+      "name": "LIGHT_NOVEL",
+      "label": "Novela ligera"
+    },
+    {
+      "name": "VISUAL_NOVEL",
+      "label": "Novela visual"
+    },
+    {
+      "name": "MANGA",
+      "label": "Manga"
+    },
+    {
+      "name": "WEB_MANGA",
+      "label": "Web manga"
+    },
+    {
+      "name": "ANIME",
+      "label": "Anime"
+    },
+    {
+      "name": "VIDEOGAME",
+      "label": "Videojuego"
+    },
+    {
+      "name": "ORIGINAL",
+      "label": "Original"
+    },
+    {
+      "name": "NOVEL",
+      "label": "Novela"
+    },
+    {
+      "name": "OTHER",
+      "label": "Otro"
+    },
+    {
+      "name": "MANHWA",
+      "label": "Manhwa"
+    },
+    {
+      "name": "MANHUA",
+      "label": "Manhua"
+    },
+    {
+      "name": "WEB_NOVEL",
+      "label": "Web novel"
+    },
+    {
+      "name": "WEBTOON",
+      "label": "Webtoon"
+    },
+    {
+      "name": "LIVE_ACTION",
+      "label": "Live action"
+    }
+  ],
+  "demographies": [
+    {
+      "name": "SHOUNEN",
+      "label": "Shounen"
+    },
+    {
+      "name": "SEINEN",
+      "label": "Seinen"
+    },
+    {
+      "name": "SHOUJO",
+      "label": "Shoujo"
+    },
+    {
+      "name": "JOSEI",
+      "label": "Josei"
+    },
+    {
+      "name": "KODOMO",
+      "label": "Kodomo"
+    }
+  ],
+  "genres": [
+    {
+      "name": "ACTION",
+      "label": "Acción"
+    },
+    {
+      "name": "ART",
+      "label": "Arte"
+    },
+    {
+      "name": "MARTIAL_ARTS",
+      "label": "Artes Marciales"
+    },
+    {
+      "name": "ADVENTURE",
+      "label": "Aventura"
+    },
+    {
+      "name": "SCIENCE_FICTION",
+      "label": "Ciencia Ficción"
+    },
+    {
+      "name": "CARS",
+      "label": "Coches"
+    },
+    {
+      "name": "COMEDY",
+      "label": "Comedia"
+    },
+    {
+      "name": "CRIME",
+      "label": "Crimen"
+    },
+    {
+      "name": "DEMONS",
+      "label": "Demonios"
+    },
+    {
+      "name": "SPORTS",
+      "label": "Deportes"
+    },
+    {
+      "name": "DRAMA",
+      "label": "Drama"
+    },
+    {
+      "name": "ECCHI",
+      "label": "Ecchi"
+    },
+    {
+      "name": "SCHOOL",
+      "label": "Escolar"
+    },
+    {
+      "name": "SPACE",
+      "label": "Espacial"
+    },
+    {
+      "name": "FAMILY",
+      "label": "Familia"
+    },
+    {
+      "name": "FANTASY",
+      "label": "Fantasía"
+    },
+    {
+      "name": "HAREM",
+      "label": "Harem"
+    },
+    {
+      "name": "HISTORICAL",
+      "label": "Histórico"
+    },
+    {
+      "name": "HORROR",
+      "label": "Horror"
+    },
+    {
+      "name": "IDOL",
+      "label": "Idol"
+    },
+    {
+      "name": "GAMES",
+      "label": "Juegos"
+    },
+    {
+      "name": "LEGAL",
+      "label": "Legal"
+    },
+    {
+      "name": "MECHA",
+      "label": "Mecha"
+    },
+    {
+      "name": "MEDICINE",
+      "label": "Medicina"
+    },
+    {
+      "name": "MILITARY",
+      "label": "Militar"
+    },
+    {
+      "name": "MYSTERY",
+      "label": "Misterio"
+    },
+    {
+      "name": "MUSIC",
+      "label": "Música"
+    },
+    {
+      "name": "PARODY",
+      "label": "Parodia"
+    },
+    {
+      "name": "POLICE",
+      "label": "Policíaco"
+    },
+    {
+      "name": "PSYCHOLOGICAL",
+      "label": "Psicológico"
+    },
+    {
+      "name": "REALITY_SHOW",
+      "label": "Reality show"
+    },
+    {
+      "name": "SLICE_OF_LIFE",
+      "label": "Recuentos de la vida"
+    },
+    {
+      "name": "ROMANCE",
+      "label": "Romance"
+    },
+    {
+      "name": "SAMURAI",
+      "label": "Samurai"
+    },
+    {
+      "name": "SHOJO_AI-YURI",
+      "label": "Shojo Ai/Yuri"
+    },
+    {
+      "name": "SHOUNEN_AI-YAOI",
+      "label": "Shounen Ai/Yaoi"
+    },
+    {
+      "name": "SUPERNATURAL",
+      "label": "Sobrenatural"
+    },
+    {
+      "name": "SUPER POWER",
+      "label": "Super poderes"
+    },
+    {
+      "name": "SUSPENSE",
+      "label": "Suspense"
+    },
+    {
+      "name": "TERROR",
+      "label": "Terror"
+    },
+    {
+      "name": "THRILLER",
+      "label": "Thriller"
+    },
+    {
+      "name": "VAMPIRES",
+      "label": "Vampiros"
+    },
+    {
+      "name": "AVANT-GARDE",
+      "label": "Vanguardia"
+    },
+    {
+      "name": "WORK",
+      "label": "Vida laboral"
+    }
+  ],
+  "seasons": [
+    {
+      "name": "WINTER",
+      "label": "Invierno"
+    },
+    {
+      "name": "SPRING",
+      "label": "Primavera"
+    },
+    {
+      "name": "SUMMER",
+      "label": "Verano"
+    },
+    {
+      "name": "FALL",
+      "label": "Otoño"
+    }
+  ],
+  "relationTypes": [
+    {
+      "name": "ADAPTATION",
+      "label": "Adaptación"
+    },
+    {
+      "name": "SOURCE",
+      "label": "Fuente"
+    },
+    {
+      "name": "PREQUEL",
+      "label": "Precuela"
+    },
+    {
+      "name": "SEQUEL",
+      "label": "Secuela"
+    },
+    {
+      "name": "SIDE_STORY",
+      "label": "Historia paralela"
+    },
+    {
+      "name": "ALTERNATIVE",
+      "label": "Alternativa"
+    },
+    {
+      "name": "SPIN-OFF",
+      "label": "Spin-off"
+    },
+    {
+      "name": "OTHER",
+      "label": "Otros"
+    }
+  ],
+  "characterRoles": [
+    {
+      "name": "MAIN",
+      "label": "Principal"
+    },
+    {
+      "name": "SUPPORTING",
+      "label": "Secundario"
+    },
+    {
+      "name": "BACKGROUND",
+      "label": "Segundo plano"
+    }
+  ],
+  "staffOccupations": [
+    {
+      "name": "DIRECTOR",
+      "label": "Director"
+    },
+    {
+      "name": "CHIEF_DIRECTOR",
+      "label": "Director Jefe"
+    },
+    {
+      "name": "ANIMATION_DIRECTOR",
+      "label": "Director de animación"
+    },
+    {
+      "name": "ART_DIRECTOR",
+      "label": "Director de arte"
+    },
+    {
+      "name": "DIRECTOR_OF_PHOTOGRAPHY",
+      "label": "Director de fotografía"
+    },
+    {
+      "name": "ASSISTANT_DIRECTOR_OF_PHOTOGRAPHY",
+      "label": "Subdirector de fotografía"
+    },
+    {
+      "name": "SCREENWRITER",
+      "label": "Guionista"
+    },
+    {
+      "name": "EDITOR",
+      "label": "Editor"
+    },
+    {
+      "name": "CHARACTER_DESIGN",
+      "label": "Diseño de personajes"
+    },
+    {
+      "name": "ARTISTIC_DESIGN",
+      "label": "Diseño artístico"
+    },
+    {
+      "name": "COLOR_DESIGN",
+      "label": "Diseño de color"
+    },
+    {
+      "name": "KEY_ANIMATOR",
+      "label": "Animador Clave"
+    },
+    {
+      "name": "ASSISTANT",
+      "label": "Asistente"
+    },
+    {
+      "name": "DIRECTOR_ASSISTANT",
+      "label": "Asistente de director"
+    },
+    {
+      "name": "PHOTOGRAPHY_ASSISTANT",
+      "label": "Asistente de fotografía"
+    },
+    {
+      "name": "ANIMATION_ASSISTANT",
+      "label": "Asistente de Animación"
+    },
+    {
+      "name": "EDITING_ASSISTANT",
+      "label": "Asistente de Edición"
+    },
+    {
+      "name": "SOUND_DIRECTOR ASSISTANT",
+      "label": "Asistente de Director de Sonido"
+    },
+    {
+      "name": "SOUND_DIRECTOR",
+      "label": "Director de sonido"
+    },
+    {
+      "name": "SOUND_EFFECTS",
+      "label": "Efectos de Sonido"
+    },
+    {
+      "name": "SPECIAL EFFECTS",
+      "label": "Efectos especiales"
+    },
+    {
+      "name": "MUSICIAN",
+      "label": "Músico"
+    },
+    {
+      "name": "PRODUCER",
+      "label": "Productor"
+    },
+    {
+      "name": "ANIMATION PRODUCER",
+      "label": "Productor de Animación"
+    },
+    {
+      "name": "MUSIC_PRODUCER",
+      "label": "Productor de música"
+    },
+    {
+      "name": "ORIGINAL_CREATOR",
+      "label": "Creador Original"
+    },
+    {
+      "name": "ORIGINAL_CHARACTER_DESIGN",
+      "label": "Diseño de personajes original"
+    },
+    {
+      "name": "STORY",
+      "label": "Historia"
+    },
+    {
+      "name": "ORIGINAL_STORY",
+      "label": "Historia Original"
+    },
+    {
+      "name": "ART",
+      "label": "Arte"
+    },
+    {
+      "name": "ILLUSTRATION",
+      "label": "Ilustración"
+    }
+  ],
+  "occupations": [
+    {
+      "name": "VOICE_ACTOR",
+      "label": "Actor de voz"
+    },
+    {
+      "name": "ACTOR",
+      "label": "Actor/Actriz"
+    },
+    {
+      "name": "ANIMATOR",
+      "label": "Animador"
+    },
+    {
+      "name": "ARRANGER",
+      "label": "Arreglista"
+    },
+    {
+      "name": "ASSISTANT",
+      "label": "Asistente"
+    },
+    {
+      "name": "DANCER",
+      "label": "Bailarín/a"
+    },
+    {
+      "name": "BASSIST",
+      "label": "Bajista"
+    },
+    {
+      "name": "DRUMMER",
+      "label": "Baterista"
+    },
+    {
+      "name": "SINGER",
+      "label": "Cantante"
+    },
+    {
+      "name": "COMPOSER",
+      "label": "Compositor"
+    },
+    {
+      "name": "DJ",
+      "label": "DJ"
+    },
+    {
+      "name": "CARTOONIST",
+      "label": "Dibujante"
+    },
+    {
+      "name": "DIRECTOR",
+      "label": "Director"
+    },
+    {
+      "name": "DESIGNER",
+      "label": "Diseñador"
+    },
+    {
+      "name": "SOUND_DESIGNER",
+      "label": "Diseñador de Sonido"
+    },
+    {
+      "name": "ANIMATION_EDITOR",
+      "label": "Editor Animación"
+    },
+    {
+      "name": "MANGA_EDITOR",
+      "label": "Editor Manga"
+    },
+    {
+      "name": "WRITER",
+      "label": "Escritor"
+    },
+    {
+      "name": "PHOTOGRAPHY",
+      "label": "Fotografía"
+    },
+    {
+      "name": "SCREENWRITER",
+      "label": "Guionista"
+    },
+    {
+      "name": "GUITARIST",
+      "label": "Guitarrista"
+    },
+    {
+      "name": "IDOL",
+      "label": "Idol"
+    },
+    {
+      "name": "ILLUSTRATOR",
+      "label": "Ilustrador"
+    },
+    {
+      "name": "LYRICIST",
+      "label": "Letrista"
+    },
+    {
+      "name": "MANGAKA",
+      "label": "Mangaka"
+    },
+    {
+      "name": "MODEL",
+      "label": "Modelo"
+    },
+    {
+      "name": "MUSICIAN",
+      "label": "Músico"
+    },
+    {
+      "name": "NARRATOR",
+      "label": "Narrador"
+    },
+    {
+      "name": "PRODUCER",
+      "label": "Productor"
+    },
+    {
+      "name": "ANIMATION_PRODUCER",
+      "label": "Productor de animación"
+    },
+    {
+      "name": "MUSIC_PRODUCER",
+      "label": "Productor de música"
+    },
+    {
+      "name": "RAPPER",
+      "label": "Rapero/a"
+    },
+    {
+      "name": "KEYBOARDIST",
+      "label": "Teclista"
+    },
+    {
+      "name": "EFFECTS_TECHNICIAN",
+      "label": "Técnico de Efectos"
+    },
+    {
+      "name": "VIOLINIST",
+      "label": "Violinista"
+    }
+  ],
+  "genresPeople": [
+    {
+      "name": "MALE",
+      "label": "Masculino"
+    },
+    {
+      "name": "FEMALE",
+      "label": "Femenino"
+    },
+    {
+      "name": "NON_BINARY",
+      "label": "No binario"
+    },
+    {
+      "name": "OTHER",
+      "label": "Otro"
+    }
+  ],
+  "groupMemberRoles": [
+    {
+      "name": "DANCER",
+      "label": "Bailarín/a"
+    },
+    {
+      "name": "BASSIST",
+      "label": "Bajista"
+    },
+    {
+      "name": "DRUMMER",
+      "label": "Baterista"
+    },
+    {
+      "name": "COMPOSER",
+      "label": "Compositor/a"
+    },
+    {
+      "name": "BACKING_VOCALIST",
+      "label": "Corista"
+    },
+    {
+      "name": "DJ",
+      "label": "DJ"
+    },
+    {
+      "name": "GUITARIST",
+      "label": "Guitarrista"
+    },
+    {
+      "name": "LEADER",
+      "label": "Líder"
+    },
+    {
+      "name": "PRODUCER",
+      "label": "Productor/a"
+    },
+    {
+      "name": "RAPPER",
+      "label": "Rapero/a"
+    },
+    {
+      "name": "KEYBOARDIST",
+      "label": "Tecladista"
+    },
+    {
+      "name": "VOCALIST",
+      "label": "Vocalista"
+    }
+  ],
+  "musicGenres": [
+    {
+      "name": "ANISON",
+      "label": "Anison"
+    },
+    {
+      "name": "BALLAD",
+      "label": "Balada"
+    },
+    {
+      "name": "C_POP",
+      "label": "C-pop"
+    },
+    {
+      "name": "ELECTRONIC",
+      "label": "Electrónica"
+    },
+    {
+      "name": "HIP_HOP",
+      "label": "Hip-hop"
+    },
+    {
+      "name": "IDOL",
+      "label": "Idol"
+    },
+    {
+      "name": "J_PUNK",
+      "label": "J-Punk"
+    },
+    {
+      "name": "J_ROCK",
+      "label": "J-Rock"
+    },
+    {
+      "name": "J_POP",
+      "label": "J-pop"
+    },
+    {
+      "name": "K_POP",
+      "label": "K-pop"
+    },
+    {
+      "name": "POP",
+      "label": "Pop"
+    },
+    {
+      "name": "PUNK",
+      "label": "Punk"
+    },
+    {
+      "name": "RNB",
+      "label": "R&B"
+    },
+    {
+      "name": "ROCK",
+      "label": "Rock"
+    },
+    {
+      "name": "VISUAL_KEI",
+      "label": "Visual kei"
+    }
+  ],
+  "titleLanguages": [
+    {
+      "name": "ROMAJI",
+      "label": "Romaji",
+      "example": "Shingeki no Kyojin"
+    },
+    {
+      "name": "NATIVE",
+      "label": "Nativo",
+      "example": "進撃の巨人"
+    },
+    {
+      "name": "ENGLISH",
+      "label": "Inglés",
+      "example": "Attack on Titan"
+    },
+    {
+      "name": "SPANISH",
+      "label": "Español",
+      "example": "Ataque a los Titanes"
+    }
+  ],
+  "nameLanguages": [
+    {
+      "name": "ROMAJI_WESTERN",
+      "label": "Romaji (Occidental)",
+      "example": "Eren Jaeger"
+    },
+    {
+      "name": "ROMAJI_EASTERN",
+      "label": "Romaji (Oriental)",
+      "example": "Jaeger Eren"
+    },
+    {
+      "name": "NATIVE",
+      "label": "Nativo",
+      "example": "エレン・イェーガー"
+    }
+  ],
+  "countriesAnimeManga": [
+    {
+      "name": "CHINA",
+      "label": "China"
+    },
+    {
+      "name": "SOUTH_KOREA",
+      "label": "Corea del Sur"
+    },
+    {
+      "name": "JAPAN",
+      "label": "Japón"
+    }
+  ],
+  "countriesSerieMovie": [
+    {
+      "name": "CHINA",
+      "label": "China"
+    },
+    {
+      "name": "SOUTH_KOREA",
+      "label": "Corea del Sur"
+    },
+    {
+      "name": "UNITED_STATES",
+      "label": "Estados Unidos"
+    },
+    {
+      "name": "JAPAN",
+      "label": "Japón"
+    },
+    {
+      "name": "UNITED_KINGDOM",
+      "label": "Reino Unido"
+    },
+    {
+      "name": "THAILAND",
+      "label": "Tailandia"
+    },
+    {
+      "name": "TAIWAN",
+      "label": "Taiwán"
+    }
+  ],
+  "externalLinks": [
+    {
+      "name": "Adult Swim"
+    },
+    {
+      "name": "Bilibili"
+    },
+    {
+      "name": "Blog"
+    },
+    {
+      "name": "Comikey"
+    },
+    {
+      "name": "Comiplex"
+    },
+    {
+      "name": "Crunchyroll"
+    },
+    {
+      "name": "Daum"
+    },
+    {
+      "name": "Discord"
+    },
+    {
+      "name": "Disney Plus"
+    },
+    {
+      "name": "ECC Ediciones"
+    },
+    {
+      "name": "Editorial Española"
+    },
+    {
+      "name": "Editorial Ivrea"
+    },
+    {
+      "name": "Editorial Latino América"
+    },
+    {
+      "name": "Editorial Original"
+    },
+    {
+      "name": "Facebook"
+    },
+    {
+      "name": "Funimation"
+    },
+    {
+      "name": "HBO"
+    },
+    {
+      "name": "HIDIVE"
+    },
+    {
+      "name": "HanCinema"
+    },
+    {
+      "name": "Hulu"
+    },
+    {
+      "name": "Instagram"
+    },
+    {
+      "name": "KakaoPage"
+    },
+    {
+      "name": "Kōdansha"
+    },
+    {
+      "name": "Leer Online"
+    },
+    {
+      "name": "Manga Plus"
+    },
+    {
+      "name": "Milky Way Ediciones"
+    },
+    {
+      "name": "Netflix"
+    },
+    {
+      "name": "Norma Editorial"
+    },
+    {
+      "name": "Panini Manga"
+    },
+    {
+      "name": "Penguin Random House"
+    },
+    {
+      "name": "Perfil"
+    },
+    {
+      "name": "Planeta Cómic"
+    },
+    {
+      "name": "Prime Video"
+    },
+    {
+      "name": "Rakuten Viki"
+    },
+    {
+      "name": "Selecta Visión"
+    },
+    {
+      "name": "Seven Seas Entertainment"
+    },
+    {
+      "name": "Shonen Jump"
+    },
+    {
+      "name": "Shonen Jump Plus"
+    },
+    {
+      "name": "Spotify"
+    },
+    {
+      "name": "Star+"
+    },
+    {
+      "name": "TVING"
+    },
+    {
+      "name": "Tapas"
+    },
+    {
+      "name": "TikTok"
+    },
+    {
+      "name": "Tomodomo"
+    },
+    {
+      "name": "Twitch"
+    },
+    {
+      "name": "Web Oficial"
+    },
+    {
+      "name": "Webtoon"
+    },
+    {
+      "name": "X"
+    },
+    {
+      "name": "YouTube"
+    },
+    {
+      "name": "iQiyi"
+    }
+  ]
+}

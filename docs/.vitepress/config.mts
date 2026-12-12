@@ -1,0 +1,129 @@
+import { defineConfig } from 'vitepress'
+
+const REPO = 'https://github.com/Kanpaiwiki/contribuir'
+
+export default defineConfig({
+  lang: 'es-ES',
+  title: 'Guía para contribuir',
+  titleTemplate: ':title · KanpaiWiki',
+  description: 'Qué datos se admiten en KanpaiWiki y con qué criterio se escriben',
+  cleanUrls: true,
+  lastUpdated: true,
+
+  // Dev en Docker: el Caddy de desarrollo llega con este Host
+  vite: {
+    server: { allowedHosts: ['contribuir.kanpaiwiki.localdev'] },
+  },
+
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['meta', { name: 'theme-color', content: '#d75c77' }],
+  ],
+
+  themeConfig: {
+    // Torii de la web: K oscura en modo claro, K clara en modo oscuro
+    logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: 'KanpaiWiki' },
+    siteTitle: 'Guía para contribuir',
+
+    nav: [
+      { text: 'Empezar', link: '/empezar/', activeMatch: '^/empezar/' },
+      { text: 'Obras', link: '/obras/', activeMatch: '^/obras/' },
+      { text: 'Fichas', link: '/fichas/personajes', activeMatch: '^/fichas/' },
+      { text: 'Valores', link: '/valores' },
+      { text: 'KanpaiWiki', link: 'https://kanpaiwiki.com' },
+    ],
+
+    // Un solo menú para todo el sitio: es corto y así se ve entero desde cualquier página
+    sidebar: [
+      {
+        text: 'Empezar',
+        items: [
+          { text: 'Cómo funciona', link: '/empezar/' },
+          { text: 'Fuentes válidas', link: '/empezar/fuentes' },
+          { text: 'Qué no se admite', link: '/empezar/no-se-admite' },
+        ],
+      },
+      {
+        text: 'Obras',
+        items: [
+          { text: 'Qué obras se admiten', link: '/obras/' },
+          { text: 'Títulos y sinónimos', link: '/obras/titulos' },
+          { text: 'Tipo, formato y estado', link: '/obras/formato' },
+          { text: 'Fechas y emisión', link: '/obras/fechas' },
+          { text: 'Episodios y capítulos', link: '/obras/episodios' },
+          { text: 'Personajes y staff', link: '/obras/personajes-staff' },
+          { text: 'Relaciones y colecciones', link: '/obras/relaciones' },
+          { text: 'Enlaces externos', link: '/obras/enlaces' },
+        ],
+      },
+      {
+        text: 'Fichas',
+        items: [
+          { text: 'Personajes', link: '/fichas/personajes' },
+          { text: 'Personas', link: '/fichas/personas' },
+          { text: 'Compañías', link: '/fichas/companias' },
+          { text: 'Grupos y canciones', link: '/fichas/grupos-canciones' },
+        ],
+      },
+      {
+        text: 'Referencia',
+        items: [
+          { text: 'Imágenes', link: '/imagenes' },
+          { text: 'Valores de los formularios', link: '/valores' },
+        ],
+      },
+    ],
+
+    socialLinks: [
+      { icon: 'github', link: REPO, ariaLabel: 'GitHub' },
+      { icon: 'discord', link: 'https://discord.com/invite/9WjnB3fWXu', ariaLabel: 'Discord' },
+      { icon: 'x', link: 'https://x.com/kanpaiwiki', ariaLabel: 'X' },
+    ],
+
+    editLink: {
+      pattern: `${REPO}/edit/main/docs/:path`,
+      text: 'Proponer un cambio en GitHub',
+    },
+
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: 'Buscar', buttonAriaLabel: 'Buscar' },
+          modal: {
+            displayDetails: 'Mostrar detalles',
+            resetButtonTitle: 'Borrar búsqueda',
+            backButtonTitle: 'Cerrar búsqueda',
+            noResultsText: 'Sin resultados para',
+            footer: {
+              selectText: 'seleccionar',
+              navigateText: 'moverse',
+              closeText: 'cerrar',
+            },
+          },
+        },
+      },
+    },
+
+    footer: {
+      message: 'Criterios para contribuir a <a href="https://kanpaiwiki.com">KanpaiWiki</a> · <a href="https://kanpaiwiki.com/ayuda">Centro de ayuda</a>',
+    },
+
+    // Textos de la interfaz en español
+    outline: { label: 'En esta página', level: [2, 3] },
+    docFooter: { prev: 'Anterior', next: 'Siguiente' },
+    lastUpdated: { text: 'Actualizado' },
+    darkModeSwitchLabel: 'Tema',
+    lightModeSwitchTitle: 'Cambiar a modo claro',
+    darkModeSwitchTitle: 'Cambiar a modo oscuro',
+    sidebarMenuLabel: 'Menú',
+    returnToTopLabel: 'Volver arriba',
+    externalLinkIcon: true,
+    notFound: {
+      title: 'Página no encontrada',
+      quote: 'Esta página no existe o ha cambiado de sitio.',
+      linkLabel: 'Ir al inicio',
+      linkText: 'Ir al inicio',
+    },
+  },
+})
