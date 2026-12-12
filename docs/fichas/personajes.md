@@ -24,10 +24,11 @@ Los **otros nombres** que revelan algo de la trama se marcan como *spoiler*: se 
 - **Género** y **fecha de nacimiento** (se puede dejar el año vacío: muchos personajes solo tienen día y mes de cumpleaños).
 - **Biografía**: hasta 5000 caracteres. Quién es, sin destripar la historia.
 
-::: warning Por decidir
-- ¿La biografía puede incluir spoilers marcados, o se evitan del todo?
-- Edad, altura, grupo sanguíneo… ¿van en la biografía?
-:::
+La biografía **no lleva spoilers**: cuenta quién es el personaje al principio de la historia. Lo que se descubre más adelante no va.
+
+Los datos oficiales como **edad, altura o grupo sanguíneo** van en una línea al final de la biografía:
+
+> Edad: 17 · Altura: 170 cm · Grupo sanguíneo: A
 
 ## Un personaje, una ficha
 
