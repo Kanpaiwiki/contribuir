@@ -10,11 +10,15 @@ En anime, cada personaje puede llevar su **actor de voz**. En manga no hay actor
 
 Si el personaje no tiene ficha, créala antes (ver [personajes](/fichas/personajes)).
 
-::: warning Por decidir
-- ¿Qué diferencia a un personaje principal de uno secundario? (Por ejemplo, principal = aparece en la portada o en el póster oficial.)
-- ¿Se añaden personajes de fondo sin nombre («Estudiante A»)?
-- Actores de voz: ¿solo el reparto japonés original, o también doblajes (inglés, español)? Hoy la wiki no guarda el idioma del doblaje, así que de momento solo el original.
-:::
+Cómo elegir el rol:
+
+- **Principal**: protagonistas y coprotagonistas, según la sinopsis y el material oficial (póster, web).
+- **Secundario**: el resto de personajes con nombre que tienen peso en la historia.
+- **Segundo plano**: personajes con nombre que salen en pocas escenas.
+
+Los personajes **sin nombre** («Estudiante A», «Soldado») no se añaden.
+
+De momento solo se añade el **reparto de voz original**. La wiki aún no guarda el idioma del doblaje, así que los actores de doblajes (español, inglés…) no van todavía.
 
 ## Reparto (series y películas)
 
@@ -27,10 +31,9 @@ Cada fila es una **persona** con una o varias **ocupaciones** en esa obra (por e
 - En manga, quien escribe la obra va como **Historia** y quien la dibuja como **Arte**; si es la misma persona, con las dos ocupaciones.
 - La ocupación es la de los **créditos oficiales**, traducida a la más parecida de la lista.
 
-::: warning Por decidir
-- ¿Hasta dónde se añade staff: solo puestos principales (dirección, guion, diseño de personajes, música…) o los créditos completos (animadores clave, etc.)?
-- ¿Se añaden personas solo como «Voz» en el staff, o solo en personajes?
-:::
+Como mínimo, los **créditos principales**: dirección, guion, diseño de personajes, música, dirección de animación y creador original. Los créditos completos (animadores clave, asistentes…) son opcionales: se admiten si vienen de los créditos oficiales.
+
+Los actores de voz van **solo en personajes**, no en el staff.
 
 ## Estudios, editorial y licencia
 

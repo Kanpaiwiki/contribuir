@@ -6,9 +6,7 @@ Actores y actrices de voz, autores, directores, músicos… cualquiera que apare
 
 Igual que en [personajes](/fichas/personajes#nombre): nombre de pila obligatorio, en **orden occidental**, y el **nombre nativo** en su escritura original. Los seudónimos y nombres artísticos van en *otros nombres*.
 
-::: warning Por decidir
-- Personas conocidas sobre todo por un seudónimo (muchos mangakas): ¿el seudónimo va como nombre principal?
-:::
+Si alguien publica con **seudónimo** (muchos mangakas), el seudónimo va como nombre principal. Su nombre real, solo si es público, va en otros nombres.
 
 ## Otros datos
 
@@ -18,9 +16,7 @@ Igual que en [personajes](/fichas/personajes#nombre): nombre de pila obligatorio
 - **Biografía**: hasta 5000 caracteres.
 - **Enlaces externos**: web oficial y redes.
 
-::: warning Por decidir
-- Datos personales: ¿se admite fecha de nacimiento si solo la publica la propia persona en redes? ¿Y lugar de nacimiento, grupo sanguíneo, pareja?
-:::
+Solo **datos públicos y oficiales**: fecha y lugar de nacimiento o grupo sanguíneo si los publica su agencia, su web o sus redes oficiales. **Nunca** pareja, familia ni otros datos de su vida privada.
 
 ## Homónimos
 

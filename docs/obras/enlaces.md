@@ -16,9 +16,7 @@ Si el sitio que quieres añadir no está en la lista, pídelo en la nota para el
 
 Nunca: webs de descarga, de *fansub* o *scanlation*, ni tiendas que no sean la oficial.
 
-::: warning Por decidir
-- ¿Se enlaza la plataforma de cada país (Crunchyroll España, Crunchyroll EE. UU.…) o solo una por plataforma?
-:::
+Si una plataforma tiene una **URL distinta en cada país**, se añade un enlace por país, cada uno con el suyo. Si la URL es la misma para todos, un solo enlace sin país.
 
 ## Tráileres
 

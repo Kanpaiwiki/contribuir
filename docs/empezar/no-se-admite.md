@@ -10,8 +10,14 @@ Estas solicitudes se rechazan siempre:
 - **Spam o autopromoción**: enlaces a webs propias, canales o tiendas no oficiales.
 - **Enlaces a sitios no oficiales** para ver o leer la obra.
 
-::: warning Por decidir
-- Contenido adulto: ¿se admite? ¿Con qué límites (por ejemplo hentai sí, pero sin imágenes explícitas)?
-- Obras de fans (doujinshi, fan animations), webcomics sin editorial, novelas web: ¿cuáles entran?
-- Obras anunciadas pero sin fecha: ¿se crea ficha en cuanto hay anuncio oficial?
-:::
+## Casos que sí entran
+
+- **Contenido adulto**, hentai incluido: se admite marcado como **+18** (ver [formato](/obras/formato#demografia-y-generos)), siempre con una **portada no explícita**.
+- **Doujinshi publicados** (en eventos o tiendas), con el formato Doujin.
+- **Webtoons y novelas web** publicados en una plataforma con editorial (Naver Webtoon, KakaoPage, Shōsetsuka ni Narō, Kakuyomu…).
+- **Obras anunciadas sin fecha**: se crea la ficha en cuanto hay anuncio oficial, en estado «Próximamente».
+
+## Casos que no entran
+
+- *Fan animations*, *fanfics* y otras obras de fans sin publicación.
+- **Animación occidental** (series y películas de animación de Estados Unidos, Europa…).

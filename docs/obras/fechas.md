@@ -8,11 +8,11 @@ Año, mes y día van en campos separados y **se puede dejar el día o el mes vac
 - **Fin**: el último episodio o capítulo.
 - Si la obra sale entera el mismo día (una película, un one-shot, una serie estrenada de golpe en una plataforma), **la fecha de fin es la misma que la de inicio**. Rellénala igual: la ficha la oculta cuando coinciden.
 
-::: warning Por decidir
-- ¿Qué cuenta como estreno: el preestreno en un festival o en cines, o la emisión normal?
-- Manga: ¿fecha de publicación en la revista o del primer tomo?
-- Obras estrenadas antes en otro país (por ejemplo un anime que se emite primero en China): ¿qué fecha manda?
-:::
+Qué fecha cuenta:
+
+- **Estreno**: la primera emisión o el primer estreno comercial. Los preestrenos, festivales y pases de prensa **no cuentan**.
+- **Manga y novelas**: la fecha del primer capítulo en la revista o la plataforma, **no la del primer tomo**.
+- **Estreno antes en otro país**: manda la fecha del **país de origen** de la obra.
 
 ## Temporada
 
@@ -25,9 +25,7 @@ Solo en anime. Es la temporada en la que se estrenó, por meses:
 | Verano | julio a septiembre |
 | Otoño | octubre a diciembre |
 
-::: warning Por decidir
-- Un anime que empieza a finales de septiembre, ¿cuenta como verano u otoño? (Muchas webs lo pasan a la temporada siguiente si empieza en las últimas semanas.)
-:::
+La temporada es la de su **mes de estreno, sin excepciones**: un anime que empieza el 28 de septiembre es de verano, aunque la mayor parte se emita en otoño.
 
 ## Hora y zona horaria
 

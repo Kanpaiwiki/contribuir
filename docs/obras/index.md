@@ -11,12 +11,16 @@ KanpaiWiki tiene cuatro tipos de obra: **anime**, **manga**, **series** y **pel�
 
 El país de origen limita qué entra en cada tipo: anime y manga admiten <Valores clave="countriesAnimeManga" inline /> y series y películas, <Valores clave="countriesSerieMovie" inline />
 
-::: warning Por decidir
-- Una película de anime: ¿va como anime con formato «Película» (lo que hace hoy la wiki) o como película? Conviene dejarlo escrito.
-- Animación occidental (series de Netflix, *cartoons*): ¿se admite?
-- Webtoons y novelas web sin editorial: ¿entran como manga/novela?
-- ¿Qué se considera una obra aparte y qué una temporada de la misma ficha? Por ejemplo, ¿cada temporada de un anime es una ficha propia (como AniList) y las de un drama van juntas?
-:::
+Además:
+
+- Una **película de anime** es un anime con formato «Película», no una película.
+- La **animación occidental** no se admite.
+- **Webtoons y novelas web** entran si están publicados en una plataforma con editorial (Naver Webtoon, KakaoPage, Shōsetsuka ni Narō, Kakuyomu…).
+
+## Una ficha por temporada
+
+- **Anime**: cada temporada o *cour* que se anuncia como tal tiene **su propia ficha** («2nd Season», «Part 2»…), unida a la anterior como secuela (ver [relaciones](/obras/relaciones)).
+- **Series**: una ficha por temporada si cada una tiene **título propio**. Si solo se numeran («Temporada 2»), todas van en la misma ficha.
 
 ## Antes de crear una ficha
 

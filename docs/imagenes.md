@@ -12,11 +12,8 @@ Se aceptan **JPG, PNG y WebP** de hasta **5 MB**. La wiki las reduce sola a los 
 - La **oficial**: el póster principal en anime, series y películas; la portada del primer tomo en manga.
 - Vertical y sin bordes, marcos ni texto añadido.
 - Se muestra hasta 1200 px de ancho, así que conviene que tenga al menos eso.
-
-::: warning Por decidir
-- ¿Tamaño mínimo para aceptarla (por ejemplo 460 px de ancho)?
-- ¿Portada en japonés o la de la edición española/inglesa?
-:::
+- Mínimo **460 px de ancho**. Por debajo se rechaza.
+- La de la **edición original** (japonesa, o la del país de origen), no la española ni la inglesa.
 
 ## Banner
 

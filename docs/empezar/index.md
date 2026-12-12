@@ -21,10 +21,17 @@ Mientras está en revisión puedes seguir editándola desde [Mis solicitudes](ht
 - **Mismo nombre no es lo mismo.** Dos personas o personajes pueden llamarse igual. Antes de crear una ficha busca si ya existe; antes de decir que dos fichas están duplicadas, comprueba que sean la misma entidad (fechas, obras, ocupación).
 - **Escribe en español** los textos que redactas tú (descripciones, notas). Los títulos y nombres van como se explica en cada página.
 
-::: warning Por decidir
-- ¿Las descripciones (sinopsis, biografías) se pueden copiar de la editorial o de otra web, o tienen que estar redactadas? ¿Con cita de la fuente?
-- ¿Hay un mínimo de datos para que se apruebe una ficha nueva (por ejemplo, título nativo + fecha + fuente)?
-:::
+## Descripciones
+
+Sinopsis, biografías y descripciones se **redactan en español**. Puedes traducir la oficial (la de la editorial, la cadena o la plataforma) citándola al final: «Fuente: Shueisha». Lo que no se admite es copiar y pegar el texto de otras wikis o bases de datos.
+
+## Mínimo para una ficha nueva
+
+Una ficha nueva necesita, como mínimo:
+
+- **Título**, con el nativo si la obra lo tiene.
+- **Tipo** y **formato**.
+- Una **fuente** en la nota para el moderador que demuestre que la obra existe.
 
 ## Si no estás de acuerdo con un rechazo
 

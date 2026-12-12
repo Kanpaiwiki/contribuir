@@ -11,10 +11,8 @@ Al crear una compañía hay que elegir su tipo, que decide dónde se puede usar:
 | Licencia | Licencia de una obra |
 | Agencia | Agencia de una persona o de un grupo |
 
-::: warning Por decidir
-- Una compañía que es a la vez editorial y licenciataria (por ejemplo, Kadokawa): ¿una ficha por tipo, o una sola? Hoy cada ficha tiene un único tipo.
-- Comités de producción y productoras que no animan: ¿se crean como estudio?
-:::
+- Cada ficha tiene **un solo tipo**. Una compañía que es a la vez editorial y licencia (por ejemplo, Kadokawa) tiene **una ficha por tipo**, con el mismo nombre.
+- Los **comités de producción** no se crean.
 
 ## Datos
 

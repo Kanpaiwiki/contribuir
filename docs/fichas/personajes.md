@@ -15,11 +15,9 @@ Nombre y apellido se escriben **en el orden occidental** (nombre primero). Cada 
 
 Los **otros nombres** que revelan algo de la trama se marcan como *spoiler*: se ocultan hasta que el usuario pulse sobre ellos.
 
-::: warning Por decidir
-- Romanización de nombres japoneses: las mismas normas que en [títulos](/obras/titulos#titulo-principal).
-- Nombres extranjeros escritos en katakana (エレン・イェーガー): ¿se usa la grafía oficial occidental («Jaeger») o la transcripción («Yeager»)?
-- Personajes con un solo nombre o un mote: ¿va en «nombre de pila»?
-:::
+- Los nombres japoneses se romanizan con las mismas normas que los [títulos](/obras/titulos#romanizacion).
+- Los **nombres extranjeros escritos en katakana** (エレン・イェーガー) van con su **grafía oficial occidental** si existe (Eren Jaeger, no Eren Yeager). Si no hay ninguna oficial, la transcripción.
+- Un personaje con **un solo nombre o un mote** lo lleva en «nombre de pila».
 
 ## Otros datos
 
