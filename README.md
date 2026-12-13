@@ -4,7 +4,7 @@ Qué datos se admiten en [KanpaiWiki](https://kanpaiwiki.com) y con qué criteri
 
 **Web:** https://contribuir.kanpaiwiki.com
 
-El **cómo** (botones, estados de una solicitud) está en el [centro de ayuda](https://kanpaiwiki.com/ayuda/contribuir/sugerir-cambios); aquí va el **qué**.
+El **cómo** (botones, estados de una solicitud) está en el [centro de ayuda](https://kanpaiwiki.com/help/contributing/suggest-changes); aquí va el **qué**.
 
 ## ¿Algo no está claro o falta un caso?
 

@@ -2,7 +2,7 @@
 
 KanpaiWiki la mantiene la comunidad. Cualquiera con cuenta puede proponer que se corrija una ficha o que se cree una nueva. Un moderador revisa la propuesta y, si está bien, la publica.
 
-Esta guía recoge **qué datos se admiten y con qué criterio se escriben**. El **cómo** (dónde está cada botón, qué significa cada estado de una solicitud) está en el [centro de ayuda](https://kanpaiwiki.com/ayuda/contribuir/sugerir-cambios).
+Esta guía recoge **qué datos se admiten y con qué criterio se escriben**. El **cómo** (dónde está cada botón, qué significa cada estado de una solicitud) está en el [centro de ayuda](https://kanpaiwiki.com/help/contributing/suggest-changes).
 
 ## El recorrido de una solicitud
 

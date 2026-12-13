@@ -106,7 +106,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: 'Criterios para contribuir a <a href="https://kanpaiwiki.com">KanpaiWiki</a> · <a href="https://kanpaiwiki.com/ayuda">Centro de ayuda</a>',
+      message: 'Criterios para contribuir a <a href="https://kanpaiwiki.com">KanpaiWiki</a> · <a href="https://kanpaiwiki.com/help">Centro de ayuda</a>',
     },
 
     // Textos de la interfaz en español
