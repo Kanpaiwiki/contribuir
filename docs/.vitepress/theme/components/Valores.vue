@@ -3,6 +3,7 @@
 // genera `npm run valores`). En tabla con el nombre interno, o en línea.
 import { computed } from 'vue'
 import valores from '../../../datos/valores.json'
+import { useMessages } from '../../i18n'
 
 type Valor = { name: string; label?: string; example?: string }
 
@@ -13,6 +14,8 @@ const props = defineProps<{
 }>()
 
 const items = computed<Valor[]>(() => (valores as Record<string, Valor[]>)[props.clave] ?? [])
+const messages = useMessages()
+const m = computed(() => messages().values)
 const conEjemplo = computed(() => items.value.some((v) => v.example))
 </script>
 
@@ -23,9 +26,9 @@ const conEjemplo = computed(() => items.value.some((v) => v.example))
   <table v-else>
     <thead>
       <tr>
-        <th>Valor</th>
-        <th>Nombre interno</th>
-        <th v-if="conEjemplo">Ejemplo</th>
+        <th>{{ m.value }}</th>
+        <th>{{ m.internalName }}</th>
+        <th v-if="conEjemplo">{{ m.example }}</th>
       </tr>
     </thead>
     <tbody>

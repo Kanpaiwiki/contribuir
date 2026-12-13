@@ -1,12 +1,98 @@
 import { defineConfig } from 'vitepress'
+import es from './i18n/es'
+import type { Messages } from './i18n/index'
 
 const REPO = 'https://github.com/Kanpaiwiki/contribuir'
 
+/**
+ * Lo que cambia por idioma: textos de la interfaz, menú y barra lateral.
+ * `prefix` es la carpeta del idioma ('' para el español, en la raíz).
+ */
+function locale(m: Messages, prefix = '') {
+  const s = m.sidebar
+  return {
+    label: m.label,
+    lang: m.lang,
+    title: m.title,
+    titleTemplate: m.titleTemplate,
+    description: m.description,
+    themeConfig: {
+      siteTitle: m.title,
+      nav: [
+        { text: m.nav.start, link: `${prefix}/getting-started/`, activeMatch: `^${prefix}/getting-started/` },
+        { text: m.nav.works, link: `${prefix}/works/`, activeMatch: `^${prefix}/works/` },
+        { text: m.nav.entries, link: `${prefix}/entries/characters`, activeMatch: `^${prefix}/entries/` },
+        { text: m.nav.values, link: `${prefix}/values` },
+        { text: 'KanpaiWiki', link: 'https://kanpaiwiki.com' },
+      ],
+
+      // Un solo menú para todo el sitio: es corto y así se ve entero desde cualquier página
+      sidebar: [
+        {
+          text: s.start,
+          items: [
+            { text: s.howItWorks, link: `${prefix}/getting-started/` },
+            { text: s.sources, link: `${prefix}/getting-started/sources` },
+            { text: s.notAllowed, link: `${prefix}/getting-started/not-allowed` },
+          ],
+        },
+        {
+          text: s.works,
+          items: [
+            { text: s.worksAllowed, link: `${prefix}/works/` },
+            { text: s.titles, link: `${prefix}/works/titles` },
+            { text: s.format, link: `${prefix}/works/format` },
+            { text: s.dates, link: `${prefix}/works/dates` },
+            { text: s.episodes, link: `${prefix}/works/episodes` },
+            { text: s.staff, link: `${prefix}/works/characters-staff` },
+            { text: s.relations, link: `${prefix}/works/relations` },
+            { text: s.links, link: `${prefix}/works/links` },
+          ],
+        },
+        {
+          text: s.entries,
+          items: [
+            { text: s.characters, link: `${prefix}/entries/characters` },
+            { text: s.people, link: `${prefix}/entries/people` },
+            { text: s.companies, link: `${prefix}/entries/companies` },
+            { text: s.groups, link: `${prefix}/entries/groups-songs` },
+          ],
+        },
+        {
+          text: s.reference,
+          items: [
+            { text: s.images, link: `${prefix}/images` },
+            { text: s.values, link: `${prefix}/values` },
+          ],
+        },
+      ],
+
+      editLink: {
+        pattern: `${REPO}/edit/main/docs/:path`,
+        text: m.editLink,
+      },
+
+      footer: { message: m.footer },
+
+      outline: { label: m.outline, level: [2, 3] as [number, number] },
+      docFooter: m.docFooter,
+      lastUpdated: { text: m.lastUpdated },
+      darkModeSwitchLabel: m.darkModeSwitchLabel,
+      lightModeSwitchTitle: m.lightModeSwitchTitle,
+      darkModeSwitchTitle: m.darkModeSwitchTitle,
+      sidebarMenuLabel: m.sidebarMenuLabel,
+      returnToTopLabel: m.returnToTopLabel,
+      langMenuLabel: m.langMenuLabel,
+      notFound: m.notFound,
+    },
+  }
+}
+
 export default defineConfig({
-  lang: 'es-ES',
-  title: 'Guía para contribuir',
-  titleTemplate: ':title · KanpaiWiki',
-  description: 'Qué datos se admiten en KanpaiWiki y con qué criterio se escriben',
+  // Idiomas: el español en la raíz; otro irá con su carpeta (ca: locale(ca, '/ca'))
+  locales: {
+    root: locale(es),
+  },
   cleanUrls: true,
   lastUpdated: true,
 
@@ -20,110 +106,26 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#d75c77' }],
   ],
 
+  // Común a todos los idiomas; lo traducible va en locale()
   themeConfig: {
     // Torii de la web: K oscura en modo claro, K clara en modo oscuro
     logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: 'KanpaiWiki' },
-    siteTitle: 'Guía para contribuir',
-
-    nav: [
-      { text: 'Empezar', link: '/getting-started/', activeMatch: '^/getting-started/' },
-      { text: 'Obras', link: '/works/', activeMatch: '^/works/' },
-      { text: 'Fichas', link: '/entries/characters', activeMatch: '^/entries/' },
-      { text: 'Valores', link: '/values' },
-      { text: 'KanpaiWiki', link: 'https://kanpaiwiki.com' },
-    ],
-
-    // Un solo menú para todo el sitio: es corto y así se ve entero desde cualquier página
-    sidebar: [
-      {
-        text: 'Empezar',
-        items: [
-          { text: 'Cómo funciona', link: '/getting-started/' },
-          { text: 'Fuentes válidas', link: '/getting-started/sources' },
-          { text: 'Qué no se admite', link: '/getting-started/not-allowed' },
-        ],
-      },
-      {
-        text: 'Obras',
-        items: [
-          { text: 'Qué obras se admiten', link: '/works/' },
-          { text: 'Títulos y sinónimos', link: '/works/titles' },
-          { text: 'Tipo, formato y estado', link: '/works/format' },
-          { text: 'Fechas y emisión', link: '/works/dates' },
-          { text: 'Episodios y capítulos', link: '/works/episodes' },
-          { text: 'Personajes y staff', link: '/works/characters-staff' },
-          { text: 'Relaciones y colecciones', link: '/works/relations' },
-          { text: 'Enlaces externos', link: '/works/links' },
-        ],
-      },
-      {
-        text: 'Fichas',
-        items: [
-          { text: 'Personajes', link: '/entries/characters' },
-          { text: 'Personas', link: '/entries/people' },
-          { text: 'Compañías', link: '/entries/companies' },
-          { text: 'Grupos y canciones', link: '/entries/groups-songs' },
-        ],
-      },
-      {
-        text: 'Referencia',
-        items: [
-          { text: 'Imágenes', link: '/images' },
-          { text: 'Valores de los formularios', link: '/values' },
-        ],
-      },
-    ],
-
     socialLinks: [
       { icon: 'github', link: REPO, ariaLabel: 'GitHub' },
       { icon: 'discord', link: 'https://discord.com/invite/9WjnB3fWXu', ariaLabel: 'Discord' },
       { icon: 'x', link: 'https://x.com/kanpaiwiki', ariaLabel: 'X' },
     ],
 
-    editLink: {
-      pattern: `${REPO}/edit/main/docs/:path`,
-      text: 'Proponer un cambio en GitHub',
-    },
-
     search: {
       provider: 'local',
       options: {
-        translations: {
-          button: { buttonText: 'Buscar', buttonAriaLabel: 'Buscar' },
-          modal: {
-            displayDetails: 'Mostrar detalles',
-            resetButtonTitle: 'Borrar búsqueda',
-            backButtonTitle: 'Cerrar búsqueda',
-            noResultsText: 'Sin resultados para',
-            footer: {
-              selectText: 'seleccionar',
-              navigateText: 'moverse',
-              closeText: 'cerrar',
-            },
-          },
+        // Por idioma, con la misma clave que en `locales`
+        locales: {
+          root: { translations: es.search },
         },
       },
     },
 
-    footer: {
-      message: 'Criterios para contribuir a <a href="https://kanpaiwiki.com">KanpaiWiki</a> · <a href="https://kanpaiwiki.com/help">Centro de ayuda</a>',
-    },
-
-    // Textos de la interfaz en español
-    outline: { label: 'En esta página', level: [2, 3] },
-    docFooter: { prev: 'Anterior', next: 'Siguiente' },
-    lastUpdated: { text: 'Actualizado' },
-    darkModeSwitchLabel: 'Tema',
-    lightModeSwitchTitle: 'Cambiar a modo claro',
-    darkModeSwitchTitle: 'Cambiar a modo oscuro',
-    sidebarMenuLabel: 'Menú',
-    returnToTopLabel: 'Volver arriba',
     externalLinkIcon: true,
-    notFound: {
-      title: 'Página no encontrada',
-      quote: 'Esta página no existe o ha cambiado de sitio.',
-      linkLabel: 'Ir al inicio',
-      linkText: 'Ir al inicio',
-    },
   },
 })
