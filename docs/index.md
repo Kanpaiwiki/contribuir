@@ -12,22 +12,22 @@ hero:
   actions:
     - theme: brand
       text: Empezar
-      link: /empezar/
+      link: /getting-started/
     - theme: alt
       text: Obras
-      link: /obras/
+      link: /works/
 
 features:
   - title: Antes de enviar
     details: Cómo se revisa una solicitud, de dónde sacar los datos y qué no se admite.
-    link: /empezar/
+    link: /getting-started/
     linkText: Cómo funciona
   - title: Anime, manga, series y películas
     details: Títulos, formato, fechas, episodios, personajes, staff y relaciones, campo a campo.
-    link: /obras/
+    link: /works/
     linkText: Ver obras
   - title: Personajes, personas y compañías
     details: Nombres, fechas de nacimiento, ocupaciones, grupos y canciones.
-    link: /fichas/personajes
+    link: /entries/characters
     linkText: Ver fichas
 ---

@@ -18,11 +18,11 @@ Los cambios de criterio los aprueba la moderación de KanpaiWiki antes de fusion
 ```
 docs/
 ├── index.md              Portada
-├── empezar/              Cómo funciona, fuentes válidas, qué no se admite
-├── obras/                Anime, manga, series y películas, campo a campo
-├── fichas/               Personajes, personas, compañías, grupos y canciones
-├── imagenes.md
-├── valores.md            Listas cerradas de los formularios
+├── getting-started/      Cómo funciona, fuentes válidas, qué no se admite
+├── works/                Anime, manga, series y películas, campo a campo
+├── entries/              Personajes, personas, compañías, grupos y canciones
+├── images.md
+├── values.md             Listas cerradas de los formularios
 └── datos/valores.json    Esas listas, exportadas de la API (generado)
 ```
 

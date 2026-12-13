@@ -4,7 +4,7 @@ Actores y actrices de voz, autores, directores, músicos… cualquiera que apare
 
 ## Nombre
 
-Igual que en [personajes](/fichas/personajes#nombre): nombre de pila obligatorio, en **orden occidental**, y el **nombre nativo** en su escritura original. Los seudónimos y nombres artísticos van en *otros nombres*.
+Igual que en [personajes](/entries/characters#nombre): nombre de pila obligatorio, en **orden occidental**, y el **nombre nativo** en su escritura original. Los seudónimos y nombres artísticos van en *otros nombres*.
 
 Si alguien publica con **seudónimo** (muchos mangakas), el seudónimo va como nombre principal. Su nombre real, solo si es público, va en otros nombres.
 
@@ -12,7 +12,7 @@ Si alguien publica con **seudónimo** (muchos mangakas), el seudónimo va como n
 
 - **Género**, **origen** y **agencia** (compañía de tipo agencia).
 - **Fecha de nacimiento** y, si ha fallecido, **de defunción**. Se pueden dejar el día o el mes vacíos.
-- **Ocupaciones**: a qué se dedica en general (actor de voz, mangaka, cantante…), no en una obra concreta. Lista en [valores](/valores#ocupacion-de-una-persona).
+- **Ocupaciones**: a qué se dedica en general (actor de voz, mangaka, cantante…), no en una obra concreta. Lista en [valores](/values#ocupacion-de-una-persona).
 - **Biografía**: hasta 5000 caracteres.
 - **Enlaces externos**: web oficial y redes.
 

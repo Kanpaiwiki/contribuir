@@ -19,7 +19,7 @@ Además:
 
 ## Una ficha por temporada
 
-- **Anime**: cada temporada o *cour* que se anuncia como tal tiene **su propia ficha** («2nd Season», «Part 2»…), unida a la anterior como secuela (ver [relaciones](/obras/relaciones)).
+- **Anime**: cada temporada o *cour* que se anuncia como tal tiene **su propia ficha** («2nd Season», «Part 2»…), unida a la anterior como secuela (ver [relaciones](/works/relations)).
 - **Series**: una ficha por temporada si cada una tiene **título propio**. Si solo se numeran («Temporada 2»), todas van en la misma ficha.
 
 ## Antes de crear una ficha
@@ -30,10 +30,10 @@ Además:
 
 ## Campo a campo
 
-- [Títulos y sinónimos](/obras/titulos)
-- [Tipo, formato y estado](/obras/formato)
-- [Fechas y emisión](/obras/fechas)
-- [Episodios y capítulos](/obras/episodios)
-- [Personajes y staff](/obras/personajes-staff)
-- [Relaciones y colecciones](/obras/relaciones)
-- [Enlaces externos](/obras/enlaces)
+- [Títulos y sinónimos](/works/titles)
+- [Tipo, formato y estado](/works/format)
+- [Fechas y emisión](/works/dates)
+- [Episodios y capítulos](/works/episodes)
+- [Personajes y staff](/works/characters-staff)
+- [Relaciones y colecciones](/works/relations)
+- [Enlaces externos](/works/links)

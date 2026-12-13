@@ -8,7 +8,7 @@ Esta guía recoge **qué datos se admiten y con qué criterio se escriben**. El 
 
 1. **Sugerir edición** en una ficha, o **Añadir contenido** para crear una nueva.
 2. Cambias lo que haga falta. Solo se envía lo que hayas tocado.
-3. En la **nota para el moderador** explicas por qué y, si el dato no es evidente, **de dónde sale** (ver [fuentes válidas](/empezar/fuentes)).
+3. En la **nota para el moderador** explicas por qué y, si el dato no es evidente, **de dónde sale** (ver [fuentes válidas](/getting-started/sources)).
 4. Un moderador la revisa: la aprueba, la rechaza con una nota o te pide cambios.
 
 Mientras está en revisión puedes seguir editándola desde [Mis solicitudes](https://kanpaiwiki.com/requests).

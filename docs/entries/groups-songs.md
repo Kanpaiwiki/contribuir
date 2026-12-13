@@ -7,7 +7,7 @@ Bandas, unidades de *idols*, dúos… cualquier grupo musical que interprete can
 - **Nombre** (obligatorio), **nombre nativo** y **otros nombres**.
 - **Origen** y **agencia**.
 - **Formación** y **disolución**: fechas parciales permitidas.
-- **Géneros musicales**: lista en [valores](/valores#generos-musicales).
+- **Géneros musicales**: lista en [valores](/values#generos-musicales).
 - **Descripción**: hasta 5000 caracteres.
 - **Enlaces externos**.
 

@@ -2,7 +2,7 @@
 
 ## Formato
 
-El formato concreta qué es la obra dentro de su tipo. Cada tipo tiene los suyos (lista completa en [valores](/valores#formato-del-anime)).
+El formato concreta qué es la obra dentro de su tipo. Cada tipo tiene los suyos (lista completa en [valores](/values#formato-del-anime)).
 
 ### Casos dudosos en anime
 
@@ -35,7 +35,7 @@ El manga usa «Publicándose» en lugar de «En emisión»; el resto de estados 
 
 ## Origen
 
-De dónde viene la historia (manga, novela ligera, original…). Si la obra adapta otra, además de marcar el origen, relaciónala con la original (ver [relaciones](/obras/relaciones)).
+De dónde viene la historia (manga, novela ligera, original…). Si la obra adapta otra, además de marcar el origen, relaciónala con la original (ver [relaciones](/works/relations)).
 
 <Valores clave="sources" inline />
 
@@ -43,7 +43,7 @@ De dónde viene la historia (manga, novela ligera, original…). Si la obra adap
 
 La **demografía** (shounen, seinen…) es la de la revista o el sello que la publica, no la del público que la ve. En anime, la de la obra original.
 
-Los **géneros** describen la obra entera, no un episodio suelto. Lista en [valores](/valores#generos).
+Los **géneros** describen la obra entera, no un episodio suelto. Lista en [valores](/values#generos).
 
 No hay un máximo de géneros, pero solo van los que **definen la obra entera**: una escena de comedia no hace que una obra sea de comedia.
 

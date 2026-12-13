@@ -20,7 +20,7 @@ Anime y series tienen una lista de episodios con estos datos:
 - **Número**: obligatorio y sin repetir.
 - **Título** y **sinopsis** del episodio.
 - **Duración**.
-- **Fecha y hora de emisión**, con su zona horaria (ver [fechas y emisión](/obras/fechas#hora-y-zona-horaria)).
+- **Fecha y hora de emisión**, con su zona horaria (ver [fechas y emisión](/works/dates#hora-y-zona-horaria)).
 - **Relleno** (*filler*): el episodio no adapta la obra original.
 - **Recap**: el episodio resume episodios anteriores.
 
