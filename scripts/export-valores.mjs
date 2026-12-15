@@ -42,26 +42,41 @@ const KEYS = [
   'externalLinks',
 ]
 
-const response = await fetch(URL)
-if (!response.ok) {
-  console.error(`No se pudo leer ${URL}: HTTP ${response.status}`)
-  process.exit(1)
+// Idiomas de la guía: el primero es el base (`label`); los demás van en
+// `labels` solo si cambian. La API elige el idioma con Accept-Language.
+const LOCALES = ['es', 'en']
+
+async function fetchDictionaries(locale) {
+  const response = await fetch(URL, { headers: { 'Accept-Language': locale } })
+  if (!response.ok) {
+    console.error(`No se pudo leer ${URL} (${locale}): HTTP ${response.status}`)
+    process.exit(1)
+  }
+  return response.json()
 }
 
-const data = await response.json()
+const [base, ...others] = await Promise.all(LOCALES.map(fetchDictionaries))
 const valores = {}
 
 for (const key of KEYS) {
-  if (!Array.isArray(data[key])) {
+  if (!Array.isArray(base[key])) {
     console.error(`La API no devuelve «${key}»`)
     process.exit(1)
   }
-  // Solo lo que se muestra: nombre interno, texto y ejemplo si lo hay
-  valores[key] = data[key].map(({ name, label, example }) => ({
-    name,
-    ...(label ? { label } : {}),
-    ...(example ? { example } : {}),
-  }))
+  // Solo lo que se muestra: nombre interno, texto (por idioma) y ejemplo si lo hay
+  valores[key] = base[key].map(({ name, label, example }) => {
+    const labels = {}
+    others.forEach((data, i) => {
+      const other = data[key]?.find((v) => v.name === name)?.label
+      if (other && other !== label) labels[LOCALES[i + 1]] = other
+    })
+    return {
+      name,
+      ...(label ? { label } : {}),
+      ...(Object.keys(labels).length ? { labels } : {}),
+      ...(example ? { example } : {}),
+    }
+  })
 }
 
 await mkdir(dirname(OUT), { recursive: true })

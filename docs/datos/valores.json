@@ -10,11 +10,17 @@
     },
     {
       "name": "SERIE",
-      "label": "Serie"
+      "label": "Serie",
+      "labels": {
+        "en": "Series"
+      }
     },
     {
       "name": "MOVIE",
-      "label": "Película"
+      "label": "Película",
+      "labels": {
+        "en": "Movie"
+      }
     }
   ],
   "formatsAnime": [
@@ -32,15 +38,24 @@
     },
     {
       "name": "MOVIE",
-      "label": "Película"
+      "label": "Película",
+      "labels": {
+        "en": "Movie"
+      }
     },
     {
       "name": "SPECIAL",
-      "label": "Especial"
+      "label": "Especial",
+      "labels": {
+        "en": "Special"
+      }
     },
     {
       "name": "MUSIC",
-      "label": "Vídeo musical"
+      "label": "Vídeo musical",
+      "labels": {
+        "en": "Music video"
+      }
     }
   ],
   "formatsManga": [
@@ -62,7 +77,10 @@
     },
     {
       "name": "WEBCOMIC",
-      "label": "Webcómic"
+      "label": "Webcómic",
+      "labels": {
+        "en": "Webcomic"
+      }
     },
     {
       "name": "ONE_SHOT",
@@ -74,15 +92,24 @@
     },
     {
       "name": "NOVEL",
-      "label": "Novela"
+      "label": "Novela",
+      "labels": {
+        "en": "Novel"
+      }
     },
     {
       "name": "LIGHT_NOVEL",
-      "label": "Novela ligera"
+      "label": "Novela ligera",
+      "labels": {
+        "en": "Light novel"
+      }
     },
     {
       "name": "COMIC",
-      "label": "Cómic"
+      "label": "Cómic",
+      "labels": {
+        "en": "Comic"
+      }
     }
   ],
   "formatsSerie": [
@@ -92,19 +119,31 @@
     },
     {
       "name": "MOVIE",
-      "label": "Película"
+      "label": "Película",
+      "labels": {
+        "en": "Movie"
+      }
     },
     {
       "name": "MINI_SERIES",
-      "label": "Miniserie"
+      "label": "Miniserie",
+      "labels": {
+        "en": "Miniseries"
+      }
     },
     {
       "name": "VARIETY",
-      "label": "Variedad"
+      "label": "Variedad",
+      "labels": {
+        "en": "Variety"
+      }
     },
     {
       "name": "DOCUMENTARY",
-      "label": "Documental"
+      "label": "Documental",
+      "labels": {
+        "en": "Documentary"
+      }
     },
     {
       "name": "REALITY",
@@ -118,15 +157,24 @@
   "statusesAnime": [
     {
       "name": "RELEASING",
-      "label": "En emisión"
+      "label": "En emisión",
+      "labels": {
+        "en": "Airing"
+      }
     },
     {
       "name": "FINISHED",
-      "label": "Finalizado"
+      "label": "Finalizado",
+      "labels": {
+        "en": "Finished"
+      }
     },
     {
       "name": "NOT_YET_RELEASED",
-      "label": "Próximamente"
+      "label": "Próximamente",
+      "labels": {
+        "en": "Coming soon"
+      }
     },
     {
       "name": "HIATUS",
@@ -134,21 +182,33 @@
     },
     {
       "name": "CANCELLED",
-      "label": "Cancelado"
+      "label": "Cancelado",
+      "labels": {
+        "en": "Cancelled"
+      }
     }
   ],
   "statusesManga": [
     {
       "name": "PUBLISHING",
-      "label": "Publicándose"
+      "label": "Publicándose",
+      "labels": {
+        "en": "Publishing"
+      }
     },
     {
       "name": "FINISHED",
-      "label": "Finalizado"
+      "label": "Finalizado",
+      "labels": {
+        "en": "Finished"
+      }
     },
     {
       "name": "NOT_YET_RELEASED",
-      "label": "Próximamente"
+      "label": "Próximamente",
+      "labels": {
+        "en": "Coming soon"
+      }
     },
     {
       "name": "HIATUS",
@@ -156,17 +216,26 @@
     },
     {
       "name": "CANCELLED",
-      "label": "Cancelado"
+      "label": "Cancelado",
+      "labels": {
+        "en": "Cancelled"
+      }
     }
   ],
   "sources": [
     {
       "name": "LIGHT_NOVEL",
-      "label": "Novela ligera"
+      "label": "Novela ligera",
+      "labels": {
+        "en": "Light novel"
+      }
     },
     {
       "name": "VISUAL_NOVEL",
-      "label": "Novela visual"
+      "label": "Novela visual",
+      "labels": {
+        "en": "Visual novel"
+      }
     },
     {
       "name": "MANGA",
@@ -182,7 +251,10 @@
     },
     {
       "name": "VIDEOGAME",
-      "label": "Videojuego"
+      "label": "Videojuego",
+      "labels": {
+        "en": "Video game"
+      }
     },
     {
       "name": "ORIGINAL",
@@ -190,11 +262,17 @@
     },
     {
       "name": "NOVEL",
-      "label": "Novela"
+      "label": "Novela",
+      "labels": {
+        "en": "Novel"
+      }
     },
     {
       "name": "OTHER",
-      "label": "Otro"
+      "label": "Otro",
+      "labels": {
+        "en": "Other"
+      }
     },
     {
       "name": "MANHWA",
@@ -242,43 +320,73 @@
   "genres": [
     {
       "name": "ACTION",
-      "label": "Acción"
+      "label": "Acción",
+      "labels": {
+        "en": "Action"
+      }
     },
     {
       "name": "ART",
-      "label": "Arte"
+      "label": "Arte",
+      "labels": {
+        "en": "Art"
+      }
     },
     {
       "name": "MARTIAL_ARTS",
-      "label": "Artes Marciales"
+      "label": "Artes Marciales",
+      "labels": {
+        "en": "Martial arts"
+      }
     },
     {
       "name": "ADVENTURE",
-      "label": "Aventura"
+      "label": "Aventura",
+      "labels": {
+        "en": "Adventure"
+      }
     },
     {
       "name": "SCIENCE_FICTION",
-      "label": "Ciencia Ficción"
+      "label": "Ciencia Ficción",
+      "labels": {
+        "en": "Sci-fi"
+      }
     },
     {
       "name": "CARS",
-      "label": "Coches"
+      "label": "Coches",
+      "labels": {
+        "en": "Cars"
+      }
     },
     {
       "name": "COMEDY",
-      "label": "Comedia"
+      "label": "Comedia",
+      "labels": {
+        "en": "Comedy"
+      }
     },
     {
       "name": "CRIME",
-      "label": "Crimen"
+      "label": "Crimen",
+      "labels": {
+        "en": "Crime"
+      }
     },
     {
       "name": "DEMONS",
-      "label": "Demonios"
+      "label": "Demonios",
+      "labels": {
+        "en": "Demons"
+      }
     },
     {
       "name": "SPORTS",
-      "label": "Deportes"
+      "label": "Deportes",
+      "labels": {
+        "en": "Sports"
+      }
     },
     {
       "name": "DRAMA",
@@ -290,19 +398,31 @@
     },
     {
       "name": "SCHOOL",
-      "label": "Escolar"
+      "label": "Escolar",
+      "labels": {
+        "en": "School"
+      }
     },
     {
       "name": "SPACE",
-      "label": "Espacial"
+      "label": "Espacial",
+      "labels": {
+        "en": "Space"
+      }
     },
     {
       "name": "FAMILY",
-      "label": "Familia"
+      "label": "Familia",
+      "labels": {
+        "en": "Family"
+      }
     },
     {
       "name": "FANTASY",
-      "label": "Fantasía"
+      "label": "Fantasía",
+      "labels": {
+        "en": "Fantasy"
+      }
     },
     {
       "name": "HAREM",
@@ -310,7 +430,10 @@
     },
     {
       "name": "HISTORICAL",
-      "label": "Histórico"
+      "label": "Histórico",
+      "labels": {
+        "en": "Historical"
+      }
     },
     {
       "name": "HORROR",
@@ -322,7 +445,10 @@
     },
     {
       "name": "GAMES",
-      "label": "Juegos"
+      "label": "Juegos",
+      "labels": {
+        "en": "Games"
+      }
     },
     {
       "name": "LEGAL",
@@ -334,31 +460,52 @@
     },
     {
       "name": "MEDICINE",
-      "label": "Medicina"
+      "label": "Medicina",
+      "labels": {
+        "en": "Medical"
+      }
     },
     {
       "name": "MILITARY",
-      "label": "Militar"
+      "label": "Militar",
+      "labels": {
+        "en": "Military"
+      }
     },
     {
       "name": "MYSTERY",
-      "label": "Misterio"
+      "label": "Misterio",
+      "labels": {
+        "en": "Mystery"
+      }
     },
     {
       "name": "MUSIC",
-      "label": "Música"
+      "label": "Música",
+      "labels": {
+        "en": "Music"
+      }
     },
     {
       "name": "PARODY",
-      "label": "Parodia"
+      "label": "Parodia",
+      "labels": {
+        "en": "Parody"
+      }
     },
     {
       "name": "POLICE",
-      "label": "Policíaco"
+      "label": "Policíaco",
+      "labels": {
+        "en": "Police"
+      }
     },
     {
       "name": "PSYCHOLOGICAL",
-      "label": "Psicológico"
+      "label": "Psicológico",
+      "labels": {
+        "en": "Psychological"
+      }
     },
     {
       "name": "REALITY_SHOW",
@@ -366,7 +513,10 @@
     },
     {
       "name": "SLICE_OF_LIFE",
-      "label": "Recuentos de la vida"
+      "label": "Recuentos de la vida",
+      "labels": {
+        "en": "Slice of life"
+      }
     },
     {
       "name": "ROMANCE",
@@ -386,11 +536,17 @@
     },
     {
       "name": "SUPERNATURAL",
-      "label": "Sobrenatural"
+      "label": "Sobrenatural",
+      "labels": {
+        "en": "Supernatural"
+      }
     },
     {
       "name": "SUPER POWER",
-      "label": "Super poderes"
+      "label": "Super poderes",
+      "labels": {
+        "en": "Super power"
+      }
     },
     {
       "name": "SUSPENSE",
@@ -406,59 +562,98 @@
     },
     {
       "name": "VAMPIRES",
-      "label": "Vampiros"
+      "label": "Vampiros",
+      "labels": {
+        "en": "Vampires"
+      }
     },
     {
       "name": "AVANT-GARDE",
-      "label": "Vanguardia"
+      "label": "Vanguardia",
+      "labels": {
+        "en": "Avant-garde"
+      }
     },
     {
       "name": "WORK",
-      "label": "Vida laboral"
+      "label": "Vida laboral",
+      "labels": {
+        "en": "Workplace"
+      }
     }
   ],
   "seasons": [
     {
       "name": "WINTER",
-      "label": "Invierno"
+      "label": "Invierno",
+      "labels": {
+        "en": "Winter"
+      }
     },
     {
       "name": "SPRING",
-      "label": "Primavera"
+      "label": "Primavera",
+      "labels": {
+        "en": "Spring"
+      }
     },
     {
       "name": "SUMMER",
-      "label": "Verano"
+      "label": "Verano",
+      "labels": {
+        "en": "Summer"
+      }
     },
     {
       "name": "FALL",
-      "label": "Otoño"
+      "label": "Otoño",
+      "labels": {
+        "en": "Autumn"
+      }
     }
   ],
   "relationTypes": [
     {
       "name": "ADAPTATION",
-      "label": "Adaptación"
+      "label": "Adaptación",
+      "labels": {
+        "en": "Adaptation"
+      }
     },
     {
       "name": "SOURCE",
-      "label": "Fuente"
+      "label": "Fuente",
+      "labels": {
+        "en": "Source"
+      }
     },
     {
       "name": "PREQUEL",
-      "label": "Precuela"
+      "label": "Precuela",
+      "labels": {
+        "en": "Prequel"
+      }
     },
     {
       "name": "SEQUEL",
-      "label": "Secuela"
+      "label": "Secuela",
+      "labels": {
+        "en": "Sequel"
+      }
     },
     {
       "name": "SIDE_STORY",
-      "label": "Historia paralela"
+      "label": "Historia paralela",
+      "labels": {
+        "en": "Side story"
+      }
     },
     {
       "name": "ALTERNATIVE",
-      "label": "Alternativa"
+      "label": "Alternativa",
+      "labels": {
+        "en": "Alternative"
+      }
     },
     {
       "name": "SPIN-OFF",
@@ -466,21 +661,33 @@
     },
     {
       "name": "OTHER",
-      "label": "Otros"
+      "label": "Otros",
+      "labels": {
+        "en": "Other"
+      }
     }
   ],
   "characterRoles": [
     {
       "name": "MAIN",
-      "label": "Principal"
+      "label": "Principal",
+      "labels": {
+        "en": "Main"
+      }
     },
     {
       "name": "SUPPORTING",
-      "label": "Secundario"
+      "label": "Secundario",
+      "labels": {
+        "en": "Supporting"
+      }
     },
     {
       "name": "BACKGROUND",
-      "label": "Segundo plano"
+      "label": "Segundo plano",
+      "labels": {
+        "en": "Background"
+      }
     }
   ],
   "staffOccupations": [
@@ -490,27 +697,45 @@
     },
     {
       "name": "CHIEF_DIRECTOR",
-      "label": "Director Jefe"
+      "label": "Director Jefe",
+      "labels": {
+        "en": "Chief director"
+      }
     },
     {
       "name": "ANIMATION_DIRECTOR",
-      "label": "Director de animación"
+      "label": "Director de animación",
+      "labels": {
+        "en": "Animation director"
+      }
     },
     {
       "name": "ART_DIRECTOR",
-      "label": "Director de arte"
+      "label": "Director de arte",
+      "labels": {
+        "en": "Art director"
+      }
     },
     {
       "name": "DIRECTOR_OF_PHOTOGRAPHY",
-      "label": "Director de fotografía"
+      "label": "Director de fotografía",
+      "labels": {
+        "en": "Director of photography"
+      }
     },
     {
       "name": "ASSISTANT_DIRECTOR_OF_PHOTOGRAPHY",
-      "label": "Subdirector de fotografía"
+      "label": "Subdirector de fotografía",
+      "labels": {
+        "en": "Assistant director of photography"
+      }
     },
     {
       "name": "SCREENWRITER",
-      "label": "Guionista"
+      "label": "Guionista",
+      "labels": {
+        "en": "Screenwriter"
+      }
     },
     {
       "name": "EDITOR",
@@ -518,137 +743,236 @@
     },
     {
       "name": "CHARACTER_DESIGN",
-      "label": "Diseño de personajes"
+      "label": "Diseño de personajes",
+      "labels": {
+        "en": "Character design"
+      }
     },
     {
       "name": "ARTISTIC_DESIGN",
-      "label": "Diseño artístico"
+      "label": "Diseño artístico",
+      "labels": {
+        "en": "Art design"
+      }
     },
     {
       "name": "COLOR_DESIGN",
-      "label": "Diseño de color"
+      "label": "Diseño de color",
+      "labels": {
+        "en": "Colour design"
+      }
     },
     {
       "name": "KEY_ANIMATOR",
-      "label": "Animador Clave"
+      "label": "Animador Clave",
+      "labels": {
+        "en": "Key animator"
+      }
     },
     {
       "name": "ASSISTANT",
-      "label": "Asistente"
+      "label": "Asistente",
+      "labels": {
+        "en": "Assistant"
+      }
     },
     {
       "name": "DIRECTOR_ASSISTANT",
-      "label": "Asistente de director"
+      "label": "Asistente de director",
+      "labels": {
+        "en": "Assistant director"
+      }
     },
     {
       "name": "PHOTOGRAPHY_ASSISTANT",
-      "label": "Asistente de fotografía"
+      "label": "Asistente de fotografía",
+      "labels": {
+        "en": "Photography assistant"
+      }
     },
     {
       "name": "ANIMATION_ASSISTANT",
-      "label": "Asistente de Animación"
+      "label": "Asistente de Animación",
+      "labels": {
+        "en": "Animation assistant"
+      }
     },
     {
       "name": "EDITING_ASSISTANT",
-      "label": "Asistente de Edición"
+      "label": "Asistente de Edición",
+      "labels": {
+        "en": "Editing assistant"
+      }
     },
     {
       "name": "SOUND_DIRECTOR ASSISTANT",
-      "label": "Asistente de Director de Sonido"
+      "label": "Asistente de Director de Sonido",
+      "labels": {
+        "en": "Assistant sound director"
+      }
     },
     {
       "name": "SOUND_DIRECTOR",
-      "label": "Director de sonido"
+      "label": "Director de sonido",
+      "labels": {
+        "en": "Sound director"
+      }
     },
     {
       "name": "SOUND_EFFECTS",
-      "label": "Efectos de Sonido"
+      "label": "Efectos de Sonido",
+      "labels": {
+        "en": "Sound effects"
+      }
     },
     {
       "name": "SPECIAL EFFECTS",
-      "label": "Efectos especiales"
+      "label": "Efectos especiales",
+      "labels": {
+        "en": "Special effects"
+      }
     },
     {
       "name": "MUSICIAN",
-      "label": "Músico"
+      "label": "Músico",
+      "labels": {
+        "en": "Musician"
+      }
     },
     {
       "name": "PRODUCER",
-      "label": "Productor"
+      "label": "Productor",
+      "labels": {
+        "en": "Producer"
+      }
     },
     {
       "name": "ANIMATION PRODUCER",
-      "label": "Productor de Animación"
+      "label": "Productor de Animación",
+      "labels": {
+        "en": "Animation producer"
+      }
     },
     {
       "name": "MUSIC_PRODUCER",
-      "label": "Productor de música"
+      "label": "Productor de música",
+      "labels": {
+        "en": "Music producer"
+      }
     },
     {
       "name": "ORIGINAL_CREATOR",
-      "label": "Creador Original"
+      "label": "Creador Original",
+      "labels": {
+        "en": "Original creator"
+      }
     },
     {
       "name": "ORIGINAL_CHARACTER_DESIGN",
-      "label": "Diseño de personajes original"
+      "label": "Diseño de personajes original",
+      "labels": {
+        "en": "Original character design"
+      }
     },
     {
       "name": "STORY",
-      "label": "Historia"
+      "label": "Historia",
+      "labels": {
+        "en": "Story"
+      }
     },
     {
       "name": "ORIGINAL_STORY",
-      "label": "Historia Original"
+      "label": "Historia Original",
+      "labels": {
+        "en": "Original story"
+      }
     },
     {
       "name": "ART",
-      "label": "Arte"
+      "label": "Arte",
+      "labels": {
+        "en": "Art"
+      }
     },
     {
       "name": "ILLUSTRATION",
-      "label": "Ilustración"
+      "label": "Ilustración",
+      "labels": {
+        "en": "Illustration"
+      }
     }
   ],
   "occupations": [
     {
       "name": "VOICE_ACTOR",
-      "label": "Actor de voz"
+      "label": "Actor de voz",
+      "labels": {
+        "en": "Voice actor"
+      }
     },
     {
       "name": "ACTOR",
-      "label": "Actor/Actriz"
+      "label": "Actor/Actriz",
+      "labels": {
+        "en": "Actor"
+      }
     },
     {
       "name": "ANIMATOR",
-      "label": "Animador"
+      "label": "Animador",
+      "labels": {
+        "en": "Animator"
+      }
     },
     {
       "name": "ARRANGER",
-      "label": "Arreglista"
+      "label": "Arreglista",
+      "labels": {
+        "en": "Arranger"
+      }
     },
     {
       "name": "ASSISTANT",
-      "label": "Asistente"
+      "label": "Asistente",
+      "labels": {
+        "en": "Assistant"
+      }
     },
     {
       "name": "DANCER",
-      "label": "Bailarín/a"
+      "label": "Bailarín/a",
+      "labels": {
+        "en": "Dancer"
+      }
     },
     {
       "name": "BASSIST",
-      "label": "Bajista"
+      "label": "Bajista",
+      "labels": {
+        "en": "Bassist"
+      }
     },
     {
       "name": "DRUMMER",
-      "label": "Baterista"
+      "label": "Baterista",
+      "labels": {
+        "en": "Drummer"
+      }
     },
     {
       "name": "SINGER",
-      "label": "Cantante"
+      "label": "Cantante",
+      "labels": {
+        "en": "Singer"
+      }
     },
     {
       "name": "COMPOSER",
-      "label": "Compositor"
+      "label": "Compositor",
+      "labels": {
+        "en": "Composer"
+      }
     },
     {
       "name": "DJ",
@@ -656,7 +980,10 @@
     },
     {
       "name": "CARTOONIST",
-      "label": "Dibujante"
+      "label": "Dibujante",
+      "labels": {
+        "en": "Cartoonist"
+      }
     },
     {
       "name": "DIRECTOR",
@@ -664,35 +991,59 @@
     },
     {
       "name": "DESIGNER",
-      "label": "Diseñador"
+      "label": "Diseñador",
+      "labels": {
+        "en": "Designer"
+      }
     },
     {
       "name": "SOUND_DESIGNER",
-      "label": "Diseñador de Sonido"
+      "label": "Diseñador de Sonido",
+      "labels": {
+        "en": "Sound designer"
+      }
     },
     {
       "name": "ANIMATION_EDITOR",
-      "label": "Editor Animación"
+      "label": "Editor Animación",
+      "labels": {
+        "en": "Animation editor"
+      }
     },
     {
       "name": "MANGA_EDITOR",
-      "label": "Editor Manga"
+      "label": "Editor Manga",
+      "labels": {
+        "en": "Manga editor"
+      }
     },
     {
       "name": "WRITER",
-      "label": "Escritor"
+      "label": "Escritor",
+      "labels": {
+        "en": "Writer"
+      }
     },
     {
       "name": "PHOTOGRAPHY",
-      "label": "Fotografía"
+      "label": "Fotografía",
+      "labels": {
+        "en": "Photography"
+      }
     },
     {
       "name": "SCREENWRITER",
-      "label": "Guionista"
+      "label": "Guionista",
+      "labels": {
+        "en": "Screenwriter"
+      }
     },
     {
       "name": "GUITARIST",
-      "label": "Guitarrista"
+      "label": "Guitarrista",
+      "labels": {
+        "en": "Guitarist"
+      }
     },
     {
       "name": "IDOL",
@@ -700,11 +1051,17 @@
     },
     {
       "name": "ILLUSTRATOR",
-      "label": "Ilustrador"
+      "label": "Ilustrador",
+      "labels": {
+        "en": "Illustrator"
+      }
     },
     {
       "name": "LYRICIST",
-      "label": "Letrista"
+      "label": "Letrista",
+      "labels": {
+        "en": "Lyricist"
+      }
     },
     {
       "name": "MANGAKA",
@@ -712,83 +1069,140 @@
     },
     {
       "name": "MODEL",
-      "label": "Modelo"
+      "label": "Modelo",
+      "labels": {
+        "en": "Model"
+      }
     },
     {
       "name": "MUSICIAN",
-      "label": "Músico"
+      "label": "Músico",
+      "labels": {
+        "en": "Musician"
+      }
     },
     {
       "name": "NARRATOR",
-      "label": "Narrador"
+      "label": "Narrador",
+      "labels": {
+        "en": "Narrator"
+      }
     },
     {
       "name": "PRODUCER",
-      "label": "Productor"
+      "label": "Productor",
+      "labels": {
+        "en": "Producer"
+      }
     },
     {
       "name": "ANIMATION_PRODUCER",
-      "label": "Productor de animación"
+      "label": "Productor de animación",
+      "labels": {
+        "en": "Animation producer"
+      }
     },
     {
       "name": "MUSIC_PRODUCER",
-      "label": "Productor de música"
+      "label": "Productor de música",
+      "labels": {
+        "en": "Music producer"
+      }
     },
     {
       "name": "RAPPER",
-      "label": "Rapero/a"
+      "label": "Rapero/a",
+      "labels": {
+        "en": "Rapper"
+      }
     },
     {
       "name": "KEYBOARDIST",
-      "label": "Teclista"
+      "label": "Teclista",
+      "labels": {
+        "en": "Keyboardist"
+      }
     },
     {
       "name": "EFFECTS_TECHNICIAN",
-      "label": "Técnico de Efectos"
+      "label": "Técnico de Efectos",
+      "labels": {
+        "en": "Effects technician"
+      }
     },
     {
       "name": "VIOLINIST",
-      "label": "Violinista"
+      "label": "Violinista",
+      "labels": {
+        "en": "Violinist"
+      }
     }
   ],
   "genresPeople": [
     {
       "name": "MALE",
-      "label": "Masculino"
+      "label": "Masculino",
+      "labels": {
+        "en": "Male"
+      }
     },
     {
       "name": "FEMALE",
-      "label": "Femenino"
+      "label": "Femenino",
+      "labels": {
+        "en": "Female"
+      }
     },
     {
       "name": "NON_BINARY",
-      "label": "No binario"
+      "label": "No binario",
+      "labels": {
+        "en": "Non-binary"
+      }
     },
     {
       "name": "OTHER",
-      "label": "Otro"
+      "label": "Otro",
+      "labels": {
+        "en": "Other"
+      }
     }
   ],
   "groupMemberRoles": [
     {
       "name": "DANCER",
-      "label": "Bailarín/a"
+      "label": "Bailarín/a",
+      "labels": {
+        "en": "Dancer"
+      }
     },
     {
       "name": "BASSIST",
-      "label": "Bajista"
+      "label": "Bajista",
+      "labels": {
+        "en": "Bassist"
+      }
     },
     {
       "name": "DRUMMER",
-      "label": "Baterista"
+      "label": "Baterista",
+      "labels": {
+        "en": "Drummer"
+      }
     },
     {
       "name": "COMPOSER",
-      "label": "Compositor/a"
+      "label": "Compositor/a",
+      "labels": {
+        "en": "Composer"
+      }
     },
     {
       "name": "BACKING_VOCALIST",
-      "label": "Corista"
+      "label": "Corista",
+      "labels": {
+        "en": "Backing vocalist"
+      }
     },
     {
       "name": "DJ",
@@ -796,27 +1210,45 @@
     },
     {
       "name": "GUITARIST",
-      "label": "Guitarrista"
+      "label": "Guitarrista",
+      "labels": {
+        "en": "Guitarist"
+      }
     },
     {
       "name": "LEADER",
-      "label": "Líder"
+      "label": "Líder",
+      "labels": {
+        "en": "Leader"
+      }
     },
     {
       "name": "PRODUCER",
-      "label": "Productor/a"
+      "label": "Productor/a",
+      "labels": {
+        "en": "Producer"
+      }
     },
     {
       "name": "RAPPER",
-      "label": "Rapero/a"
+      "label": "Rapero/a",
+      "labels": {
+        "en": "Rapper"
+      }
     },
     {
       "name": "KEYBOARDIST",
-      "label": "Tecladista"
+      "label": "Tecladista",
+      "labels": {
+        "en": "Keyboardist"
+      }
     },
     {
       "name": "VOCALIST",
-      "label": "Vocalista"
+      "label": "Vocalista",
+      "labels": {
+        "en": "Vocalist"
+      }
     }
   ],
   "musicGenres": [
@@ -826,7 +1258,10 @@
     },
     {
       "name": "BALLAD",
-      "label": "Balada"
+      "label": "Balada",
+      "labels": {
+        "en": "Ballad"
+      }
     },
     {
       "name": "C_POP",
@@ -834,7 +1269,10 @@
     },
     {
       "name": "ELECTRONIC",
-      "label": "Electrónica"
+      "label": "Electrónica",
+      "labels": {
+        "en": "Electronic"
+      }
     },
     {
       "name": "HIP_HOP",
@@ -890,16 +1328,25 @@
     {
       "name": "NATIVE",
       "label": "Nativo",
+      "labels": {
+        "en": "Native"
+      },
       "example": "進撃の巨人"
     },
     {
       "name": "ENGLISH",
       "label": "Inglés",
+      "labels": {
+        "en": "English"
+      },
       "example": "Attack on Titan"
     },
     {
       "name": "SPANISH",
       "label": "Español",
+      "labels": {
+        "en": "Spanish"
+      },
       "example": "Ataque a los Titanes"
     }
   ],
@@ -907,16 +1354,25 @@
     {
       "name": "ROMAJI_WESTERN",
       "label": "Romaji (Occidental)",
+      "labels": {
+        "en": "Romaji (Western)"
+      },
       "example": "Eren Jaeger"
     },
     {
       "name": "ROMAJI_EASTERN",
       "label": "Romaji (Oriental)",
+      "labels": {
+        "en": "Romaji (Eastern)"
+      },
       "example": "Jaeger Eren"
     },
     {
       "name": "NATIVE",
       "label": "Nativo",
+      "labels": {
+        "en": "Native"
+      },
       "example": "エレン・イェーガー"
     }
   ],
@@ -927,11 +1383,17 @@
     },
     {
       "name": "SOUTH_KOREA",
-      "label": "Corea del Sur"
+      "label": "Corea del Sur",
+      "labels": {
+        "en": "South Korea"
+      }
     },
     {
       "name": "JAPAN",
-      "label": "Japón"
+      "label": "Japón",
+      "labels": {
+        "en": "Japan"
+      }
     }
   ],
   "countriesSerieMovie": [
@@ -941,27 +1403,45 @@
     },
     {
       "name": "SOUTH_KOREA",
-      "label": "Corea del Sur"
+      "label": "Corea del Sur",
+      "labels": {
+        "en": "South Korea"
+      }
     },
     {
       "name": "UNITED_STATES",
-      "label": "Estados Unidos"
+      "label": "Estados Unidos",
+      "labels": {
+        "en": "United States"
+      }
     },
     {
       "name": "JAPAN",
-      "label": "Japón"
+      "label": "Japón",
+      "labels": {
+        "en": "Japan"
+      }
     },
     {
       "name": "UNITED_KINGDOM",
-      "label": "Reino Unido"
+      "label": "Reino Unido",
+      "labels": {
+        "en": "United Kingdom"
+      }
     },
     {
       "name": "THAILAND",
-      "label": "Tailandia"
+      "label": "Tailandia",
+      "labels": {
+        "en": "Thailand"
+      }
     },
     {
       "name": "TAIWAN",
-      "label": "Taiwán"
+      "label": "Taiwán",
+      "labels": {
+        "en": "Taiwan"
+      }
     }
   ],
   "externalLinks": [

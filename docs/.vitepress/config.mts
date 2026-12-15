@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress'
 import es from './i18n/es'
+import en from './i18n/en'
 import type { Messages } from './i18n/index'
 
 const REPO = 'https://github.com/Kanpaiwiki/contribuir'
@@ -89,9 +90,10 @@ function locale(m: Messages, prefix = '') {
 }
 
 export default defineConfig({
-  // Idiomas: el español en la raíz; otro irá con su carpeta (ca: locale(ca, '/ca'))
+  // Idiomas: el español en la raíz y cada otro en su carpeta (docs/en/…)
   locales: {
     root: locale(es),
+    en: locale(en, '/en'),
   },
   cleanUrls: true,
   lastUpdated: true,
@@ -122,6 +124,7 @@ export default defineConfig({
         // Por idioma, con la misma clave que en `locales`
         locales: {
           root: { translations: es.search },
+          en: { translations: en.search },
         },
       },
     },
