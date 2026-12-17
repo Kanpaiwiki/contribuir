@@ -32,4 +32,4 @@ El **título del episodio** va en este orden de preferencia:
 
 Un episodio es de **relleno** si no adapta la obra original. Márcalo solo si hay fuentes que lo comparen con el original, no por intuición.
 
-Las películas y las obras de un solo episodio no tienen lista de episodios.
+Las películas y las obras de un solo episodio no tienen lista de episodios. La excepción es una película de anime que se estrena **por partes** (por ejemplo, en cuatro entregas el mismo año): pon en **Episodios** el número de partes y cada una va como un episodio con su propia fecha de estreno.
