@@ -83,3 +83,7 @@ Descarga `/api/v1/dictionaries` y guarda en `docs/datos/valores.json` los diccio
 - `Dockerfile.prod`: compila la web y la sirve con `vitepress preview` en el puerto 4173.
 
 En los dos casos, el proxy de KanpaiWiki la publica en su dominio (`contribuir.kanpaiwiki.com`).
+
+## Licencia
+
+El contenido y el código de este repositorio están bajo [CC BY 4.0](LICENSE): se pueden copiar y adaptar citando a KanpaiWiki. Los nombres y el logo de KanpaiWiki no entran en la licencia.

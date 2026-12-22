@@ -1,5 +1,6 @@
 {
   "name": "kanpaiwiki-contribuir",
+  "license": "CC-BY-4.0",
   "private": true,
   "type": "module",
   "description": "Guía para contribuir a KanpaiWiki: qué datos se admiten y con qué criterio",
