@@ -1,89 +1,75 @@
-<p align="center">
-  <a href="https://contribuir.kanpaiwiki.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/public/logo-dark.svg">
-      <img src="docs/public/logo-light.svg" alt="KanpaiWiki" height="72">
-    </picture>
-  </a>
-</p>
+<div align="center">
 
-<h1 align="center">Guía para contribuir a KanpaiWiki</h1>
+<img src=".github/assets/banner.png" alt="Contribuir, la guía de KanpaiWiki" width="100%">
 
-<p align="center">
-  Qué datos van en KanpaiWiki y cómo se escriben, para que tus solicitudes se aprueben a la primera.<br>
-  <a href="https://contribuir.kanpaiwiki.com"><strong>contribuir.kanpaiwiki.com</strong></a>
-  · <a href="https://contribuir.kanpaiwiki.com/en/">English</a>
-  · <a href="https://kanpaiwiki.com">kanpaiwiki.com</a>
-</p>
+<br><br>
+
+**¿Has visto un dato mal? ¿Falta tu serie favorita?**<br>
+KanpaiWiki la hacemos entre todos. Aquí tienes cómo acertar a la primera.
+
+[![Leer la guía](https://img.shields.io/badge/Leer_la_guía-d75c77?style=for-the-badge)](https://contribuir.kanpaiwiki.com)
+[![Read it in English](https://img.shields.io/badge/Read_it_in_English-5b7fa5?style=for-the-badge)](https://contribuir.kanpaiwiki.com/en/)
+
+</div>
+
+<br>
+
+## 🌸 Cualquiera puede ayudar
+
+[KanpaiWiki](https://kanpaiwiki.com) es una wiki de anime, manga y contenido asiático hecha por
+su comunidad. Con una cuenta puedes corregir una ficha o proponer una nueva:
+
+1. **Propones** el cambio desde la propia ficha.
+2. **Cuentas de dónde sale** el dato, si no es evidente.
+3. **Un moderador lo revisa** y, si está bien, lo publica.
+
+Esta guía reúne los criterios que se siguen al revisar. Los mismos para todos.
+
+<br>
+
+## 📖 Con ejemplos, campo a campo
+
+¿Qué título va primero? ¿Qué fecha cuenta como estreno? ¿Qué imagen vale de portada? Cada duda
+tiene su página.
+
+<div align="center">
+<a href="https://contribuir.kanpaiwiki.com/works/titles"><img src=".github/assets/guia.png" alt="La página de títulos y sinónimos de la guía, con una tabla de ejemplos" width="760"></a>
+</div>
+
+<br>
+
+## 🗂️ Qué vas a encontrar
+
+| Si quieres saber… | Ve a |
+|:--|:--|
+| Cómo se revisa una solicitud, qué fuentes valen y qué no se admite | [Antes de enviar](https://contribuir.kanpaiwiki.com/getting-started/) |
+| Cómo rellenar un anime, un manga, una serie o una película | [Obras](https://contribuir.kanpaiwiki.com/works/) |
+| Qué poner en personajes, personas, compañías, grupos y canciones | [Fichas](https://contribuir.kanpaiwiki.com/entries/characters) |
+| Qué portadas, banners y fotos se aceptan | [Imágenes](https://contribuir.kanpaiwiki.com/images) |
+| Qué significa cada opción de los formularios | [Valores](https://contribuir.kanpaiwiki.com/values) |
+
+¿Buscas dónde está cada botón? Eso lo explica el
+[centro de ayuda](https://kanpaiwiki.com/help/contributing/suggest-changes).
+
+## 💬 La guía también se puede mejorar
+
+¿Algo no está claro o falta un caso?
+
+- [Cuéntanoslo aquí](https://github.com/Kanpaiwiki/contribuir/issues), con un ejemplo si lo tienes.
+- O corrígelo tú: cada página tiene al final un enlace «Proponer un cambio en GitHub».
+- Si prefieres hablarlo antes, estamos en [Discord](https://discord.com/invite/9WjnB3fWXu).
+
+Los cambios de criterio los aprueba la moderación de KanpaiWiki antes de publicarse.
+
+<br>
+
+<div align="center">
 
 ---
 
-[KanpaiWiki](https://kanpaiwiki.com) es una wiki comunitaria de anime, manga y contenido asiático: cualquiera puede sugerir que se cree o se corrija una ficha, y la moderación revisa cada solicitud. Esta guía reúne los criterios con los que se revisan: los mismos que siguen los moderadores.
+**Gracias por echar una mano.** Cada dato corregido lo aprovecha quien viene detrás. *Kanpai!* 🍶
 
-El **cómo** (botones, estados de una solicitud) está en el [centro de ayuda](https://kanpaiwiki.com/help/contributing/suggest-changes); aquí va el **qué**.
+<sub>¿Vas a trabajar en la web de la guía? Empieza por la <a href="DESARROLLO.md">guía de desarrollo</a>.<br>
+Licencia <a href="LICENSE">CC BY 4.0</a>: puedes copiar y adaptar todo citando a KanpaiWiki. Los nombres y el logo de KanpaiWiki no entran en la licencia.</sub>
 
-## Qué hay en la guía
-
-- **[Antes de enviar](https://contribuir.kanpaiwiki.com/getting-started/)**: cómo se revisa una solicitud, qué fuentes valen y qué no se admite.
-- **[Obras](https://contribuir.kanpaiwiki.com/works/)**: anime, manga, series y películas campo a campo: títulos y sinónimos, tipo y formato, fechas, episodios, personajes y staff, relaciones y enlaces.
-- **[Fichas](https://contribuir.kanpaiwiki.com/entries/characters)**: personajes, personas, compañías, grupos y canciones.
-- **[Imágenes](https://contribuir.kanpaiwiki.com/images)**: qué portadas, banners y fotos se aceptan.
-- **[Valores](https://contribuir.kanpaiwiki.com/values)**: las listas cerradas de los formularios (formatos, estados, géneros, ocupaciones…).
-
-## ¿Algo no está claro o falta un caso?
-
-- Abre un [*issue*](https://github.com/Kanpaiwiki/contribuir/issues) contando el caso (con un ejemplo de ficha si lo hay).
-- O, mejor, un *pull request* con la corrección. Cada página tiene un enlace «Proponer un cambio en GitHub».
-
-Los cambios de criterio los aprueba la moderación de KanpaiWiki antes de fusionarse. Para comentarlo antes, en el [Discord de KanpaiWiki](https://discord.com/invite/9WjnB3fWXu).
-
----
-
-## Para trabajar en este repositorio
-
-La web está hecha con [VitePress](https://vitepress.dev), en español (raíz) e inglés (`docs/en/`).
-
-```
-docs/
-├── index.md              Portada
-├── getting-started/      Cómo funciona, fuentes válidas, qué no se admite
-├── works/                Anime, manga, series y películas, campo a campo
-├── entries/              Personajes, personas, compañías, grupos y canciones
-├── images.md
-├── values.md             Listas cerradas de los formularios
-├── en/                   Lo mismo, en inglés
-└── datos/valores.json    Esas listas, exportadas de la API (generado)
-```
-
-Las listas de valores (formatos, estados, géneros, ocupaciones…) se pintan con el componente `<Valores clave="…" />` a partir de `docs/datos/valores.json`. Ese fichero no se edita a mano.
-
-### Desarrollo
-
-Requiere Node 22.
-
-```bash
-npm install
-npm run docs:dev      # servidor local con recarga
-npm run docs:build    # web estática en docs/.vitepress/dist
-```
-
-#### Actualizar los valores
-
-Con el entorno de desarrollo de KanpaiWiki levantado (o `VALORES_URL` apuntando a otra API):
-
-```bash
-npm run valores
-```
-
-Descarga `/api/v1/dictionaries` y guarda en `docs/datos/valores.json` los diccionarios que usa la guía. Se commitea cuando cambia algún diccionario en la API.
-
-### Despliegue
-
-- `Dockerfile`: desarrollo (`vitepress dev` en el puerto 5173, con el código montado como volumen).
-- `Dockerfile.prod`: compila la web y la sirve con `vitepress preview` en el puerto 4173.
-
-En los dos casos, el proxy de KanpaiWiki la publica en su dominio (`contribuir.kanpaiwiki.com`).
-
-## Licencia
-
-El contenido y el código de este repositorio están bajo [CC BY 4.0](LICENSE): se pueden copiar y adaptar citando a KanpaiWiki. Los nombres y el logo de KanpaiWiki no entran en la licencia.
+</div>
